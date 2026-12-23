@@ -4,6 +4,7 @@
 
 const { execFileSync } = require("child_process");
 const crypto = require("crypto");
+const os = require("os");
 const path = require("path");
 const fs = require("fs");
 
@@ -138,12 +139,25 @@ function main() {
       stdio: "inherit",
     });
   } catch (err) {
-    if (err.status !== undefined) {
+    if (typeof err.status === "number") {
       process.exit(err.status);
+    }
+    if (err.signal) {
+      const sigNum = os.constants.signals[err.signal];
+      process.exit(typeof sigNum === "number" ? 128 + sigNum : 1);
     }
     console.error(err.message);
     process.exit(1);
   }
 }
 
-main();
+if (require.main === module) {
+  main();
+}
+
+module.exports = {
+  detectPlatform,
+  getBinaryName,
+  resolveBinaryPath,
+  verifyBinaryIntegrity,
+};
