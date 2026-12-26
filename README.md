@@ -1,182 +1,164 @@
-# habibiahmada-terminal
+<div align="center">
 
-[![npm version](https://img.shields.io/npm/v/habibiahmada?logo=npm&color=cb3837)](https://www.npmjs.com/package/habibiahmada)
-[![npm downloads](https://img.shields.io/npm/dm/habibiahmada?logo=npm)](https://www.npmjs.com/package/habibiahmada)
-[![license](https://img.shields.io/npm/l/habibiahmada)](LICENSE)
+<h1>habibiahmada-terminal</h1>
 
-Interactive CLI portfolio untuk **Habibi Ahmad Aziz** — Full-Stack Web Developer.
+<p>
+  Portfolio <strong>Habibi Ahmad Aziz</strong> yang bisa dijelajahi langsung dari terminal.<br>
+  Isinya sama dengan <a href="https://www.habibiahmada.dev">habibiahmada.dev</a>, dibuat dengan Go dan Bubble Tea.
+</p>
 
-![habibiahmada terminal preview](assets/preview.png)
+<p>
+  <a href="https://www.npmjs.com/package/habibiahmada"><img src="https://img.shields.io/npm/v/habibiahmada?logo=npm&color=cb3837" alt="Versi npm"></a>
+  <a href="https://www.npmjs.com/package/habibiahmada"><img src="https://img.shields.io/npm/dm/habibiahmada?logo=npm" alt="Unduhan npm per bulan"></a>
+  <a href="https://github.com/habibiahmada/portofolio-terminal/actions/workflows/ci.yml"><img src="https://github.com/habibiahmada/portofolio-terminal/actions/workflows/ci.yml/badge.svg?branch=main" alt="Status CI"></a>
+  <img src="https://img.shields.io/badge/Go-1.24+-00718A?logo=go&logoColor=white" alt="Go 1.24 ke atas">
+  <a href="LICENSE"><img src="https://img.shields.io/npm/l/habibiahmada" alt="Lisensi MIT"></a>
+</p>
 
-Proyek ini adalah **satu Go TUI** (Bubble Tea + Lip Gloss) yang dijalankan melalui dua jalur distribusi:
+<p>
+  <a href="#coba-sekarang"><strong>Coba sekarang</strong></a> ·
+  <a href="#kontrol">Kontrol</a> ·
+  <a href="#data-selalu-sama-dengan-website">Data</a> ·
+  <a href="#development">Development</a> ·
+  <a href="docs/index.md">Dokumentasi</a>
+</p>
 
-```bash
-npx habibiahmada          # jalankan TUI portfolio (Go binary via npm wrapper)
-```
+<img src="assets/preview.png" width="860" alt="Halaman Home di terminal: banner HABIBI, menu halaman, dan enam proyek unggulan">
 
-Website portfolio (`https://habibiahmada.dev`) dan terminal portfolio berbagi identitas visual yang sama, namun merupakan presentation layer terpisah.
+</div>
 
----
-
-## 🚀 Akses Cepat
-
-| Pengguna | Perintah | Keterangan |
-|---|---|---|
-| **Pengguna** | `npx habibiahmada` | Jalankan langsung di laptop Anda (local binary) |
-| **Developer** | `make dev` | Jalankan development mode |
-| **Developer** | `make test` | Jalankan unit test |
-
----
-
-## 🎮 Kontrol Navigasi & Input
-
-| Tombol / Aksi | Fungsi |
-|---|---|
-| `↑` / `↓` / `k` / `j` | Navigasi menu sidebar / scroll konten |
-| `→` / `Enter` | Masuk ke area konten / buka detail project |
-| `←` / `Esc` | Kembali ke sidebar navigasi / keluar dari detail |
-| `P` | *[Shortcut]* Langsung lompat ke halaman **Projects** |
-| `C` | *[Shortcut]* Langsung lompat ke halaman **Contact** |
-| `V` | *[Shortcut]* Buka **CV Modal Viewer** |
-| `M` / Klik Mouse | *[Easter Egg]* Interaksi dengan **Maskot CRT Robot** |
-| `s` / `S` | Toggle mode seleksi teks native terminal (release mouse capture) |
-| `?` / `F1` | Buka / tutup overlay bantuan keyboard |
-| `q` / `Ctrl+C` | Keluar dari aplikasi |
-
-### 🖱️ Dukungan Mouse
-- **Wheel Scroll**: Scroll konten ke atas dan ke bawah
-- **Klik Menu / Rail**: Berpindah antar halaman
-- **Klik Card Project**: Membuka halaman detail project
-- **Scrollbar Drag**: Drag/klik posisi scrollbar untuk navigasi cepat
-- **Klik Maskot**: Memicu animasi kedip mata & reaksi marah jika diklik berkali-kali!
-
----
-
-## ✨ Fitur Unggulan
-
-- **🎨 Red & Blue Glitch Aesthetic**: Desain dark-first bernuansa cyber-terminal modern dengan warna aksen merah (`#ef4444`) dan biru glitch (`#3b82f6`).
-- **📐 Fully Responsive (Horizontal & Vertikal)**: 
-  - Layout otomatis berpusat secara horizontal di layar lebar.
-  - Jarak atas (*top padding*) dan viewport konten otomatis menyesuaikan dengan tinggi jendela terminal (dari split-pane IDE kecil hingga monitor 4K).
-- **📦 2-Column Featured Cards**: Grid project unggulan di halaman Home yang sejajar presisi dan dapat dinavigasi langsung menggunakan keyboard (`↑↓` + `Enter`).
-- **🤖 Maskot Robot CRT Interaktif**:
-  - **Normal**: Animasi bernapas dan berkedip sesekali.
-  - **Klik 1–2x (`M`)**: Mengedipkan mata gembira (`─ ─`, `^ ^`, `★ ★`) dan tersenyum (`╰▽╯`).
-  - **Klik berkali-kali**: Menjadi marah dengan mata tajam (`◣ ◢`), border merah, dan tanda urat kemarahan **`╬` / `⑊`** (simbol anime vein tanpa emoji).
-- **📄 In-App CV Modal Viewer**: Tekan `V` dari halaman Home untuk melihat ringkasan CV lengkap langsung di dalam terminal.
-
----
-
-## 🏛️ Ekosistem Portfolio
-
-```
-                     habibiahmada.dev
-                            │
-              ┌─────────────┴─────────────┐
-              │                           │
-           Website                     Terminal
-              │                           │
-   habibiahmada.dev             npx habibiahmada
-              │                           │
-              └───────────┬───────────────┘
-                          │
-                     Same Portfolio
-```
-
-| Interface | Perintah | Runtime | Ketergantungan |
-|---|---|---|---|
-| **Website** | `https://habibiahmada.dev` | Browser → Cloudflare → Vercel → Next.js | Supabase |
-| **CLI (local)** | `npx habibiahmada` | Laptop user → Go binary → Bubble Tea | Node.js (hanya wrapper unduhan) |
-
----
-
-## 🛠️ Tech Stack
-
-| Layer | Teknologi | Fungsi |
-|---|---|---|
-| **Runtime** | Go 1.22+ | Aplikasi TUI inti |
-| **TUI Engine** | [Bubble Tea](https://github.com/charmbracelet/bubbletea) | State management & terminal event loop |
-| **Styling** | [Lip Gloss](https://github.com/charmbracelet/lipgloss) | Layout, border, warna, dan rendering ANSI |
-| **Distribusi** | npm | Binary distribution wrapper untuk `npx habibiahmada` |
-
----
-
-## 📁 Struktur Proyek
-
-```
-habibiahmada-terminal/
-├── assets/                   # Screenshot preview & gambar
-├── cmd/
-│   ├── portfolio/main.go     # Entry point local / npx
-│   └── ssh/main.go           # Entry point SSH server (tidak di-deploy sejak 21 Nov 2026)
-├── internal/
-│   ├── animation/            # Framework animasi & ticker
-│   ├── components/           # UI Reusable (Header, NavRail, Footer, Cards, Mascot, dll.)
-│   ├── data/                 # Bundled portfolio data (Profile, Projects, Skills, dll.)
-│   ├── styles/               # Definisi warna terpusat (Lip Gloss)
-│   └── tui/                  # Screen views, app model, input handler, cache layout
-├── npm/                      # npm package wrapper untuk npx
-├── scripts/                  # Script build multi-platform & deploy
-├── docs/                     # Dokumentasi arsitektur & panduan lengkap
-├── go.mod
-├── go.sum
-├── Makefile
-└── README.md
-```
-
----
-
-## 📋 Daftar Halaman TUI
-
-1. **Home**: Hero banner `HABIBI`, availability badge, deskripsi, 4 featured project cards interaktif, trusted partners, dan quick actions.
-2. **About**: Bio perjalanan karir, filosofi rekayasa perangkat lunak, fokus keahlian, dan statistik.
-3. **Projects**: Arsip seluruh proyek dengan indikator seleksi tebal `▌`, badge `★ Featured`, tag pills, serta halaman case study detail (`←`/`→` prev/next, `Esc` back).
-4. **Open Source**: Repo publik (autumnnote-plus, CLI ini, emoji-picker) dengan fakta singkat, perintah install, dan link source. Data diambil dari `/api/public/terminal/open-source`, dengan salinan bawaan saat offline.
-5. **Skills**: Skill teknis per domain (Frontend, Backend, DevOps, AI/Data) dengan visualisasi proficiency.
-6. **Experience**: Riwayat pekerjaan, peranan, pencapaian kunci, serta riwayat edukasi formal.
-7. **Certificates**: Sertifikasi profesional terverifikasi dengan link kredensial.
-8. **Services**: Solusi dan layanan web engineering end-to-end yang ditawarkan.
-9. **Contact**: Saluran kontak langsung (Email, GitHub, LinkedIn, Website) dan ketersediaan freelance/full-time.
-
----
-
-## 📚 Dokumentasi Lengkap
-
-| Dokumen | Isi |
-|---|---|
-| [docs/user-guide.md](docs/user-guide.md) | Panduan lengkap akses terminal (`npx`) & troubleshooting |
-| [docs/getting-started.md](docs/getting-started.md) | Panduan setup proyek untuk developer baru |
-| [docs/development-guide.md](docs/development-guide.md) | Workflow pengembangan, penambahan data, dan testing |
-| [docs/design-system.md](docs/design-system.md) | Spesifikasi warna, tipografi, dan komponen Lip Gloss |
-| [docs/pages.md](docs/pages.md) | Rincian konten dan struktur tiap halaman TUI |
-| [docs/architecture.md](docs/architecture.md) | Arsitektur sistem, isolation layer, dan pipeline CI/CD |
-| [docs/task-list.md](docs/task-list.md) | Roadmap dan status pengembangan |
-| [AGENTS.md](AGENTS.md) | Panduan bagi AI Coding Assistant |
-
----
-
-## 💻 Development & Pengujian
+## Coba sekarang
 
 ```bash
-# Clone repository
-git clone https://github.com/habibiahmada/habibiahmada-terminal.git
-cd habibiahmada-terminal
+npx habibiahmada
+```
 
-# Unduh dependensi Go
-go mod download
+Tidak perlu clone atau memasang Go. Cukup Node.js 14 ke atas, di Linux (x64, arm64), macOS (Intel, Apple Silicon), atau Windows (x64).
 
-# Jalankan dalam development mode
+## Isi aplikasi
+
+| Halaman | Isi |
+|---------|-----|
+| **Home** | Perkenalan, enam proyek unggulan, sekolah dan tim |
+| **About** | Cerita singkat, cara kerja, angka ringkas |
+| **Projects** | Semua proyek, masing-masing dengan studi kasus |
+| **Open Source** | Proyek publik, perintah pasang, dan tautan sumber |
+| **Skills** | Teknologi per kategori |
+| **Experience** | Pekerjaan dan pendidikan |
+| **Certificates** | Sertifikat beserta penerbit dan tautan kredensial |
+| **Services** | Layanan yang ditawarkan |
+| **Contact** | Email, GitHub, LinkedIn, website |
+
+Tampilan menyesuaikan lebar dan tinggi jendela, mendukung mouse, dan punya robot CRT yang bereaksi saat diklik.
+
+## Kontrol
+
+| Tombol | Fungsi |
+|--------|--------|
+| `↑` `↓` atau `k` `j` | Pindah menu atau gulir konten |
+| `PgUp` `PgDn` `Home` `End` | Gulir lebih jauh |
+| `Enter` atau `→` | Masuk ke konten, buka proyek |
+| `Esc` atau `←` | Kembali |
+| `h` `l` | Proyek sebelumnya dan berikutnya (di halaman detail) |
+| `?` atau `F1` | Bantuan |
+| `q` atau `Ctrl+C` | Keluar |
+
+<details>
+<summary><strong>Pintasan lain dan mouse</strong></summary>
+
+<br>
+
+| Tombol | Fungsi |
+|--------|--------|
+| `P` `C` `V` | Dari Home: Projects, Contact, ringkasan CV |
+| `R` | Saat offline: coba ambil data terbaru lagi |
+| `s` | Mode seleksi teks bawaan terminal |
+| `M` | Sapa robot CRT |
+
+Mouse: roda untuk menggulir, klik menu untuk pindah halaman, klik kartu untuk membuka proyek, dan seret scrollbar untuk melompat.
+
+</details>
+
+## Data selalu sama dengan website
+
+```mermaid
+flowchart LR
+  Web["habibiahmada.dev<br>/api/public/*"] -->|saat aplikasi dibuka| TUI["npx habibiahmada"]
+  Web -->|make sync-data| Snap[Salinan offline di binary]
+  Snap -->|tanpa internet| TUI
+```
+
+Proyek, studi kasus, sertifikat, dan proyek open source diambil dari API website setiap kali aplikasi dibuka. Kalau tidak ada internet, aplikasi memakai salinan yang ikut di dalam binary. Detailnya ada di [strategi data](docs/data-strategy.md).
+
+## Tech stack
+
+| Bagian | Teknologi |
+|--------|-----------|
+| Aplikasi | [Go](https://go.dev) |
+| Antarmuka | [Bubble Tea](https://github.com/charmbracelet/bubbletea) dan [Lip Gloss](https://github.com/charmbracelet/lipgloss) |
+| Distribusi | npm, sebagai pembungkus binary |
+| CI dan rilis | GitHub Actions |
+
+## Development
+
+Butuh Go 1.24 ke atas dan, bila ada, Make.
+
+```bash
+git clone https://github.com/habibiahmada/portofolio-terminal.git
+cd portofolio-terminal
 make dev
-
-# Jalankan seluruh unit test
-go test ./... -count=1
-
-# Build binary untuk semua platform (Linux, macOS, Windows)
-make build
 ```
 
----
+| Perintah | Fungsi |
+|----------|--------|
+| `make dev` | Jalankan aplikasi |
+| `make test` | Jalankan semua test |
+| `make lint` | vet, format, dan test |
+| `make sync-data` | Perbarui salinan offline dari website |
+| `make build` | Build binary untuk lima platform |
 
-## 📄 Lisensi
+<details>
+<summary><strong>Struktur proyek</strong></summary>
 
-Proyek ini dilisensikan di bawah lisensi [MIT](LICENSE).
+```text
+cmd/
+  portfolio/       Entry point aplikasi
+  sync-data/       Pengambil salinan offline
+  ssh/             Server SSH lama, tidak di-deploy
+internal/
+  tui/             Halaman, navigasi, sinkronisasi
+  components/      Bagian UI yang dipakai ulang
+  data/            Data dan pengambil API
+    snapshot/      Salinan offline (JSON)
+  sanitize/        Pembersih teks dari API
+  styles/          Warna dan gaya
+  animation/       Animasi
+npm/               Pembungkus untuk npx
+scripts/           Build dan rilis
+docs/              Dokumentasi
+```
+
+</details>
+
+## Dokumentasi
+
+| Dokumen | Untuk |
+|---------|-------|
+| [Panduan pengguna](docs/user-guide.md) | Menjalankan aplikasi dan mengatasi masalah |
+| [Getting started](docs/getting-started.md) | Menyiapkan proyek pertama kali |
+| [Panduan development](docs/development-guide.md) | Mengubah data dan tampilan |
+| [Strategi data](docs/data-strategy.md) | Sinkronisasi dengan website |
+| [Deployment](docs/deployment.md) | Merilis ke npm |
+| [Semua dokumen](docs/index.md) | Indeks lengkap |
+
+<div align="center">
+
+<br>
+
+**Terbuka untuk kerja freelance dan full-time, remote (WIB).**
+
+[Website](https://www.habibiahmada.dev) · [Email](mailto:contact@habibiahmada.dev) · [LinkedIn](https://www.linkedin.com/in/habibiahmada) · [GitHub](https://github.com/habibiahmada)
+
+<sub>Lisensi <a href="LICENSE">MIT</a></sub>
+
+</div>

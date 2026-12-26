@@ -1,61 +1,58 @@
-# habibiahmada
+<div align="center">
 
-Interactive terminal portfolio for **Habibi Ahmad Aziz** — full-stack web developer.
+<h1>habibiahmada</h1>
 
-Run the Bubble Tea TUI locally without cloning the Go repo:
+<p>
+  The portfolio of <strong>Habibi Ahmad Aziz</strong>, full-stack developer, in your terminal.<br>
+  Same content as <a href="https://www.habibiahmada.dev">habibiahmada.dev</a>.
+</p>
+
+<img src="https://raw.githubusercontent.com/habibiahmada/portofolio-terminal/main/assets/preview.png" width="760" alt="Home screen in a terminal with a HABIBI banner, a page menu, and six featured projects">
+
+</div>
+
+## Run it
 
 ```bash
 npx habibiahmada
 ```
 
-Website: [habibiahmada.dev](https://habibiahmada.dev)
+You need Node.js 14 or newer. The app itself is a native Go binary for Linux (x64, arm64), macOS (Intel, Apple Silicon), and Windows (x64).
 
-## What you get
+## What is inside
 
-- **Home** — featured projects, availability, quick actions
-- **Projects** — full archive with case-study detail (live data when online)
-- **Skills, Experience, Certificates, Services, Contact**
+Home, About, Projects with case studies, Open Source, Skills, Experience, Certificates, Services, and Contact.
 
-Portfolio project data syncs from the website API when internet is available; a bundled offline copy is used as fallback.
+Projects, case studies, certificates, and open source entries come from the website each time you open the app. Without internet it uses the copy that ships with the package.
 
-## Requirements
-
-- **Node.js** ≥ 14 (wrapper only — the TUI is a native Go binary)
-- Supported platforms: Linux (x64/arm64), macOS (Intel/Apple Silicon), Windows (x64)
-
-## Navigation
+## Keys
 
 | Keys | Action |
 |------|--------|
-| `↑` / `↓` / `j` / `k` | Navigate / scroll |
-| `→` / `Enter` | Focus content / open detail |
-| `←` / `Esc` | Back to nav |
-| `P` | Jump to Projects (from Home) |
-| `C` | Contact |
-| `V` | CV viewer |
-| `R` | Retry live portfolio sync (when offline) |
+| `↑` `↓` or `k` `j` | Move or scroll |
+| `Enter` or `→` | Open |
+| `Esc` or `←` | Back |
+| `h` `l` | Previous or next project |
+| `P` `C` `V` | From Home: Projects, Contact, CV |
+| `R` | When offline: try to fetch the latest data again |
+| `s` | Select text with the mouse |
 | `?` | Help |
-| `q` / `Ctrl+C` | Quit |
+| `q` or `Ctrl+C` | Quit |
 
-Mouse wheel scroll and click navigation are supported. Press `s` to toggle native text selection.
+The mouse works too: scroll, click the menu, or click a project.
 
-## Environment
+## Options
 
-| Variable | Description |
-|----------|-------------|
-| `PORTFOLIO_API_URL` | Override API base (default `https://www.habibiahmada.dev`) |
+| Variable | Default | Use |
+|----------|---------|-----|
+| `PORTFOLIO_API_URL` | `https://www.habibiahmada.dev` | Read data from another address |
 
-## Install globally (optional)
+To keep the command installed:
 
 ```bash
 npm install -g habibiahmada
-habibiahmada
 ```
 
-## License
+## Links
 
-MIT © [Habibi Ahmad Aziz](https://habibiahmada.dev)
-
-## Repository
-
-[github.com/habibiahmada/portofolio-terminal](https://github.com/habibiahmada/portofolio-terminal)
+[Source code](https://github.com/habibiahmada/portofolio-terminal) · [Website](https://www.habibiahmada.dev) · [Email](mailto:contact@habibiahmada.dev) · MIT license
