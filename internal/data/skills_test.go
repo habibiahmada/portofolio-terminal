@@ -4,8 +4,8 @@ import "testing"
 
 func TestGetSkills(t *testing.T) {
 	skills := GetSkills()
-	if len(skills) != 16 {
-		t.Errorf("expected exactly 16 skills, got %d", len(skills))
+	if len(skills) != 22 {
+		t.Errorf("expected exactly 22 skills, got %d", len(skills))
 	}
 
 	seen := make(map[string]bool)

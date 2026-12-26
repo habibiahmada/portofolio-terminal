@@ -56,14 +56,6 @@ func TestGetPress(t *testing.T) {
 	}
 }
 
-func TestGetCaseStudiesCoverAllProjects(t *testing.T) {
-	for _, p := range bundledProjects() {
-		if bundledCaseStudy(p.Slug) == nil {
-			t.Errorf("missing case study for slug %q", p.Slug)
-		}
-	}
-}
-
 func TestGetOpenSourceProjects(t *testing.T) {
 	projects := GetOpenSourceProjects()
 	if len(projects) == 0 {

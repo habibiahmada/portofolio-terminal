@@ -33,8 +33,8 @@ func (m *App) renderAboutHero(cw int) string {
 	bio := "I am a full-stack web developer passionate about building scalable, " +
 		"user-centric applications and solid architectural foundations. Having graduated " +
 		"in Software Engineering from SMKN 1 Karawang in 2026, I spent May to November 2026 " +
-		"as a Web Developer at PT Webekspres Teknologi Indonesia, shipping client sites and my part " +
-		"of platforms with a mobile app and an API behind them. I am now looking for a full-time role."
+		"as a Web Developer at PT Webekspres Teknologi Indonesia, building 28 client projects, from WordPress " +
+		"catalogs to platforms with a mobile app and an API behind them. I am now looking for a full-time role."
 
 	lines := []string{name, title, "", badge, ""}
 	lines = append(lines, components.WrapText(bio, cw-2)...)
@@ -67,7 +67,7 @@ func (m *App) renderAboutStats(cw int) string {
 		{
 			badge: "[Top 15 Capstone]",
 			title: "Best Capstone Project - Coding Camp powered by DBS Foundation (2025)",
-			desc:  "CultureConnect platform selected among top 15 capstone teams nationally.",
+			desc:  "CultureConnect platform finished in the Top 15 Best Capstone Projects.",
 		},
 		{
 			badge: "[Country Winner]",

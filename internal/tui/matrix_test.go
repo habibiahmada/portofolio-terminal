@@ -72,7 +72,7 @@ func TestScreensContentCompleteness(t *testing.T) {
 	}{
 		{
 			screen:   ScreenHome,
-			expected: []string{"Featured Work", "Trusted & Supported By", "Quick Actions"},
+			expected: []string{"Featured Work", "Where I have learned and worked", "Quick Actions"},
 		},
 		{
 			screen:   ScreenAbout,
@@ -80,7 +80,7 @@ func TestScreensContentCompleteness(t *testing.T) {
 		},
 		{
 			screen:   ScreenSkills,
-			expected: []string{"Tools & Technologies", "Frontend & UI Development", "Backend & API Engineering", "Databases & Data Modeling"},
+			expected: []string{"Tools & Technologies", "Frontend & Mobile", "Backend & API Engineering", "Databases & Storage"},
 		},
 		{
 			screen:   ScreenExperience,
@@ -92,7 +92,7 @@ func TestScreensContentCompleteness(t *testing.T) {
 		},
 		{
 			screen:   ScreenServices,
-			expected: []string{"Services & Solutions", "How I Ship", "Web Design & Mobile-First", "Frontend Development"},
+			expected: []string{"Services & Solutions", "How I Ship", "Responsive web design", "Frontend in React and Next.js"},
 		},
 		{
 			screen:   ScreenOpenSource,

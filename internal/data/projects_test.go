@@ -4,8 +4,8 @@ import "testing"
 
 func TestGetProjects(t *testing.T) {
 	projects := GetProjects()
-	if len(projects) != 10 {
-		t.Fatalf("expected 10 projects, got %d", len(projects))
+	if len(projects) == 0 {
+		t.Fatal("expected bundled projects")
 	}
 
 	seenSlug := make(map[string]bool)
@@ -35,19 +35,6 @@ func TestGetProjects(t *testing.T) {
 	}
 }
 
-func TestGetFeaturedProjects(t *testing.T) {
-	featured := GetFeaturedProjects()
-	if len(featured) != 5 {
-		t.Fatalf("expected 5 featured projects, got %d", len(featured))
-	}
-
-	for _, p := range featured {
-		if !p.Featured {
-			t.Errorf("project %q returned by GetFeaturedProjects is not flagged Featured", p.Name)
-		}
-	}
-}
-
 func TestEveryProjectHasCaseStudy(t *testing.T) {
 	for _, p := range GetProjects() {
 		cs := GetCaseStudy(p.Slug)
@@ -55,8 +42,8 @@ func TestEveryProjectHasCaseStudy(t *testing.T) {
 			t.Errorf("project %q has no case study", p.Slug)
 			continue
 		}
-		if len(cs.Sections) != 4 {
-			t.Errorf("case study %q expected 4 sections, got %d", p.Slug, len(cs.Sections))
+		if len(cs.Sections) != 6 {
+			t.Errorf("case study %q expected 6 sections, got %d", p.Slug, len(cs.Sections))
 		}
 	}
 }

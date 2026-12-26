@@ -1,5 +1,7 @@
 package data
 
+import "strconv"
+
 // GetProfile returns the developer profile data, synced with docs/pages.md.
 func GetProfile() Profile {
 	return Profile{
@@ -14,7 +16,7 @@ func GetProfile() Profile {
 		School:       "SMKN 1 Karawang (Software Engineering)",
 		Stats: []Stat{
 			{Value: "3+", Label: "Years Building"},
-			{Value: "10+", Label: "Projects Shipped"},
+			{Value: strconv.Itoa(len(GetProjects())), Label: "Projects"},
 			{Value: "2", Label: "Awards Won"},
 		},
 	}

@@ -1,0 +1,605 @@
+[
+  {
+    "slug": "miru",
+    "name": "MIRU: integrated waste-bank system (web, mobile, API)",
+    "year": "2026",
+    "description": "Bank sampah work (deposits, pickups, weigh-ins, balances) breaks down in spreadsheets once staff, coordinators, and the district share one queue. On the Webekspres team I built the MIRU-G web admin on the same API as the residents' mobile app, so every transaction stays in sync. Live in production at mirubanksampah.id.",
+    "description_id": "Operasional bank sampah (setoran, jemput, timbang, saldo) kacau di spreadsheet begitu petugas, koordinator, dan distrik berbagi satu antrean. Bersama tim Webekspres saya membangun admin web MIRU-G di atas API yang sama dengan aplikasi mobile nasabah, sehingga setiap transaksi tetap sinkron. Sudah berjalan di production di mirubanksampah.id.",
+    "tags": [
+      "Next.js",
+      "TypeScript",
+      "Flutter",
+      "Dart",
+      "Python",
+      "Django",
+      "PostgreSQL",
+      "Redis",
+      "MinIO",
+      "Docker",
+      "Tailwind CSS"
+    ],
+    "live": "https://mirubanksampah.id",
+    "featured": true
+  },
+  {
+    "slug": "hk-gold-vip",
+    "name": "HK GOLD VIP: loyalty app and back office for a gold jeweller",
+    "year": "2026",
+    "description": "A gold jeweller with branches across Indonesia wanted members to see their points, tier, and rewards without asking a cashier. On the Webekspres team I built across the HK GOLD VIP stack: the Flutter member app, the Laravel Filament back office for staff, and the Bun/Elysia API between them. Live at hkgoldvip.com and on Google Play.",
+    "description_id": "Toko perhiasan emas dengan cabang di berbagai kota ingin member bisa melihat poin, tier, dan reward sendiri tanpa bertanya ke kasir. Bersama tim Webekspres saya mengerjakan seluruh lapisan HK GOLD VIP: aplikasi member Flutter, backoffice Laravel Filament untuk staf, dan API Bun/Elysia di antaranya. Sudah live di hkgoldvip.com dan Google Play.",
+    "tags": [
+      "Flutter",
+      "Laravel Filament",
+      "ElysiaJS",
+      "MySQL"
+    ],
+    "live": "https://hkgoldvip.com",
+    "featured": true
+  },
+  {
+    "slug": "e-vote",
+    "name": "E-Vote: from voice to action",
+    "year": "2025",
+    "description": "OSIS elections at SMKN 1 Karawang ran on paper ballots and manual tallies, with long queues and slow results. I built E-Vote so students vote on campus devices and results are ready when voting closes.",
+    "description_id": "Pemilihan OSIS di SMKN 1 Karawang memakai surat suara kertas dan hitung manual, dengan antrean panjang dan hasil yang lama. Saya membangun E-Vote agar siswa memilih lewat perangkat sekolah dan hasil siap begitu pemungutan ditutup.",
+    "tags": [
+      "PHP",
+      "Laravel",
+      "Bootstrap",
+      "MySQL"
+    ],
+    "live": "https://vote.smkn1karawang.sch.id/",
+    "featured": true
+  },
+  {
+    "slug": "jepangku",
+    "name": "JepangKu: news, language courses, and jobs for Japan on one account",
+    "year": "2026",
+    "description": "People who follow Japan, study Japanese, and want to work there are the same audience, so JepangKu became four apps on one account: News, an LMS, a job board, and a Core API for identity and XP. On the Webekspres team I worked across all four, most of all the LMS and Work.",
+    "description_id": "Orang yang mengikuti berita Jepang, belajar bahasanya, dan ingin bekerja di sana adalah audiens yang sama, jadi JepangKu menjadi empat aplikasi dalam satu akun: News, LMS, portal kerja, dan Core API untuk identitas dan XP. Bersama tim Webekspres saya mengerjakan keempatnya, terutama LMS dan Work.",
+    "tags": [
+      "Next.js",
+      "Bun",
+      "ElysiaJS",
+      "Prisma",
+      "PostgreSQL",
+      "Clerk",
+      "Cloudflare R2"
+    ],
+    "live": "https://jepangku.com",
+    "featured": true
+  },
+  {
+    "slug": "culture-connect",
+    "name": "CultureConnect: Come explore with us",
+    "year": "2025",
+    "description": "Travelers get generic itineraries that ignore local culture. With a distributed Coding Camp team I helped build CultureConnect, which recommends personal cultural experiences that support local communities.",
+    "description_id": "Wisatawan sering mendapat itinerary generik yang mengabaikan budaya lokal. Bersama tim Coding Camp lintas kota saya ikut membangun CultureConnect, yang merekomendasikan pengalaman budaya yang personal dan mendukung komunitas lokal.",
+    "tags": [
+      "Python",
+      "React",
+      "Machine Learning",
+      "Express",
+      "Prisma"
+    ],
+    "live": "https://culture-connect-iota.vercel.app/",
+    "featured": true
+  },
+  {
+    "slug": "agrify",
+    "name": "Smartfarm AI: Smart Solutions for Modern Agriculture",
+    "year": "2025",
+    "description": "Smallholder farmers rarely get timely, local advice they can act on. In a team of three I built the web UI and ML integration for Smartfarm AI (Agrify), turning model output into practical advice.",
+    "description_id": "Petani kecil jarang mendapat saran lokal yang tepat waktu dan bisa langsung dipakai. Dalam tim bertiga saya membangun UI web dan integrasi ML Smartfarm AI (Agrify) yang mengubah output model jadi saran praktis.",
+    "tags": [
+      "React",
+      "Python",
+      "Machine Learning",
+      "JavaScript"
+    ],
+    "live": "",
+    "featured": true
+  },
+  {
+    "slug": "aisyncraft",
+    "name": "Aisyn Craft: upcycled floral and artisanal home-decor catalog",
+    "year": "2026",
+    "description": "A craft brand lives on a consistent look. I worked on Aisyn Craft's catalog for upcycled floral arrangements, home decor, and artisanal merch, together with the UI design system behind it.",
+    "description_id": "Brand kerajinan hidup dari tampilan yang konsisten. Saya ikut mengerjakan katalog Aisyn Craft untuk rangkaian bunga daur ulang, dekorasi rumah, dan merchandise artisan, bersama design system UI-nya.",
+    "tags": [
+      "WordPress",
+      "Catalog",
+      "UI"
+    ],
+    "live": "https://aisyncraft.id",
+    "featured": false
+  },
+  {
+    "slug": "aksara-pustaka",
+    "name": "Aksara Pustaka: Manage Libraries more transparently",
+    "year": "2026",
+    "description": "School library records were split across notebooks and spreadsheets, so overdue books slipped through. I built Aksara Pustaka to track books, members, loans, returns, and stock in one place.",
+    "description_id": "Catatan perpustakaan sekolah tersebar di buku tulis dan spreadsheet, sehingga buku terlambat sering lolos. Saya membangun Aksara Pustaka untuk mencatat buku, anggota, peminjaman, pengembalian, dan stok di satu tempat.",
+    "tags": [
+      "Laravel",
+      "MySQL",
+      "PHP",
+      "Tailwind CSS"
+    ],
+    "live": "",
+    "featured": false
+  },
+  {
+    "slug": "anugrah-tour",
+    "name": "Anugrah Tour: Sampit travel-agency website",
+    "year": "2026",
+    "description": "Travel buyers compare packages and want proof an agency is legitimate. I worked on PT Anugrah Tour and Travel's Sampit site so tours, Umrah, tickets, hotels, and car hire are easy to compare on any screen.",
+    "description_id": "Calon pelanggan travel membandingkan paket dan ingin bukti agensinya resmi. Saya ikut mengerjakan situs PT Anugrah Tour and Travel Sampit agar tur, umrah, tiket, hotel, dan sewa mobil mudah dibandingkan di layar apa pun.",
+    "tags": [
+      "WordPress",
+      "Elementor",
+      "PHP",
+      "Company Profile"
+    ],
+    "live": "https://www.ptanugrahtourandtravel.com/",
+    "featured": false
+  },
+  {
+    "slug": "aspalindo-hotmix",
+    "name": "Aspalindo Hotmix: road-paving contractor website",
+    "year": "2026",
+    "description": "Contractors win work on proven capability. I worked on a Ciawi-Bogor hotmix contractor site that shows paving, overlay, and patching work with a project portfolio and a free-survey request.",
+    "description_id": "Kontraktor mendapat proyek dari bukti kemampuan. Saya ikut mengerjakan situs kontraktor hotmix Ciawi-Bogor yang menampilkan pengaspalan, overlay, dan tambal jalan dengan portofolio proyek dan permintaan survei gratis.",
+    "tags": [
+      "WordPress",
+      "Elementor",
+      "PHP",
+      "Company Profile"
+    ],
+    "live": "https://aspalidohotmix.com",
+    "featured": false
+  },
+  {
+    "slug": "bagiberkah",
+    "name": "BagiBerkah: interactive digital THR with gamification and AI",
+    "year": "2026",
+    "description": "Digital THR is usually a dull transfer form. I built BagiBerkah to make giving it playful with mini-games, while keeping allocation choices clear and the payment path real.",
+    "description_id": "THR digital biasanya cuma form transfer yang membosankan. Saya membangun BagiBerkah agar berbagi THR terasa seru lewat mini-game, dengan pilihan alokasi yang jelas dan alur pembayaran yang nyata.",
+    "tags": [
+      "Next.js",
+      "Express",
+      "Prisma",
+      "Mayar",
+      "Xendit"
+    ],
+    "live": "https://bagiberkah.vercel.app",
+    "featured": false
+  },
+  {
+    "slug": "banten-prioritas",
+    "name": "Banten Prioritas: regional news portal for Banten",
+    "year": "2026",
+    "description": "Banten readers need local politics and government news from a newsroom that knows the region. I worked on Banten Prioritas, a news portal with headline, politics, photo, and video desks, an editorial team page, and the cyber-media guidelines Indonesian outlets must publish.",
+    "description_id": "Pembaca di Banten butuh berita politik dan pemerintahan dari redaksi yang paham daerahnya. Saya ikut mengerjakan Banten Prioritas, portal berita dengan rubrik headline, politik, foto, dan video, halaman susunan redaksi, serta pedoman media siber yang wajib dimiliki media Indonesia.",
+    "tags": [
+      "WordPress",
+      "PHP",
+      "News portal",
+      "DelikWP"
+    ],
+    "live": "https://bantenprioritas.id",
+    "featured": false
+  },
+  {
+    "slug": "eduglobal",
+    "name": "Edu Global: international-education consultancy website",
+    "year": "2026",
+    "description": "Families planning to study abroad need a consultant they can trust for the whole journey. I worked on Edu Global Academy's site with program pages, articles, FAQ, and partner logos, including its UKM Malaysia partnership.",
+    "description_id": "Keluarga yang merencanakan kuliah ke luar negeri butuh konsultan yang bisa dipercaya dari awal sampai akhir. Saya ikut mengerjakan situs Edu Global Academy dengan halaman program, artikel, FAQ, dan logo mitra, termasuk kemitraan UKM Malaysia.",
+    "tags": [
+      "WordPress",
+      "Elementor",
+      "PHP",
+      "Education"
+    ],
+    "live": "https://eduglobal.co.id/",
+    "featured": false
+  },
+  {
+    "slug": "forklift-listrik",
+    "name": "Forklift Listrik: electric forklift catalog and consultation site",
+    "year": "2026",
+    "description": "Buyers rarely know which forklift spec fits their site, so a plain product list does not sell. I worked on a catalog of new and used units, batteries, and chargers that leads into a WhatsApp consultation.",
+    "description_id": "Pembeli jarang tahu spesifikasi forklift yang cocok, jadi daftar produk biasa tidak cukup. Saya ikut mengerjakan katalog unit baru dan bekas, baterai, serta charger yang mengarahkan ke konsultasi WhatsApp.",
+    "tags": [
+      "WordPress",
+      "Elementor",
+      "WooCommerce",
+      "PHP",
+      "Catalog"
+    ],
+    "live": "https://forkliftlistrik.com",
+    "featured": false
+  },
+  {
+    "slug": "giftara-souvenir",
+    "name": "Giftara: corporate souvenir and merchandise catalog",
+    "year": "2026",
+    "description": "Corporate gift buyers want to browse by product and picture their logo before asking for a quote. I worked on Giftara's souvenir catalog with categories, an order flow, and a portfolio gallery.",
+    "description_id": "Pembeli souvenir perusahaan ingin menelusuri per produk dan membayangkan logonya sebelum minta penawaran. Saya ikut mengerjakan katalog souvenir Giftara dengan kategori, alur pemesanan, dan galeri portofolio.",
+    "tags": [
+      "WordPress",
+      "Elementor",
+      "WooCommerce",
+      "PHP",
+      "Catalog"
+    ],
+    "live": "https://giftarasouvenir.com",
+    "featured": false
+  },
+  {
+    "slug": "hatta",
+    "name": "Hatta Global Partner: training and consulting company website",
+    "year": "2026",
+    "description": "Consulting is sold on trust in the people behind it. I worked on PT Hatta Global Partner's landing page, built around client pain points in ISO, SOP, and leadership training, and set up the hosting firewall.",
+    "description_id": "Jasa konsultan dijual lewat kepercayaan pada orang di baliknya. Saya ikut mengerjakan landing page PT Hatta Global Partner yang berangkat dari masalah klien soal ISO, SOP, dan pelatihan kepemimpinan, serta mengatur firewall hosting.",
+    "tags": [
+      "Vite",
+      "JavaScript",
+      "Landing Page",
+      "SPA"
+    ],
+    "live": "https://hatta.web.id",
+    "featured": false
+  },
+  {
+    "slug": "indatu",
+    "name": "Indatu: bilingual trading and shipping company website",
+    "year": "2026",
+    "description": "Overseas partners pick a trading company on reliability and reach. I worked on Indatu's bilingual (ID and EN) trading and shipping site with a product catalog and Google Analytics.",
+    "description_id": "Mitra luar negeri memilih perusahaan dagang dari keandalan dan jangkauannya. Saya ikut mengerjakan situs dagang dan pengiriman Indatu dalam dua bahasa (ID dan EN) dengan katalog produk dan Google Analytics.",
+    "tags": [
+      "WordPress",
+      "Elementor",
+      "PHP",
+      "Bilingual",
+      "Google Analytics"
+    ],
+    "live": "https://www.indatu.co.id/",
+    "featured": false
+  },
+  {
+    "slug": "inventoryflow",
+    "name": "Inventoryflow: Equipment loan management system",
+    "year": "2026",
+    "description": "Schools tracked equipment loans in spreadsheets, so approvals stalled and returns went missing. I built Inventoryflow to handle inventory, loan requests, approvals, and returns with stock numbers people can trust.",
+    "description_id": "Sekolah mencatat peminjaman alat di spreadsheet, sehingga persetujuan macet dan pengembalian hilang. Saya membangun Inventoryflow untuk inventaris, pengajuan pinjam, persetujuan, dan pengembalian dengan stok yang bisa dipercaya.",
+    "tags": [
+      "Laravel",
+      "Tailwind CSS",
+      "PHP",
+      "MySQL"
+    ],
+    "live": "",
+    "featured": false
+  },
+  {
+    "slug": "ittihadiyah-tanreassona",
+    "name": "Ittihadiyah Tanreassona: Islamic boarding school profile and news",
+    "year": "2026",
+    "description": "Parents choosing a boarding school weigh values, curriculum, and how to enrol. I worked on Pondok Pesantren Ittihadiyah Tanreassona Pinrang's site with its profile, news, student achievements, and PPDB admissions.",
+    "description_id": "Orang tua yang memilih pesantren menimbang nilai, kurikulum, dan cara mendaftar. Saya ikut mengerjakan situs Pondok Pesantren Ittihadiyah Tanreassona Pinrang dengan profil, berita, prestasi santri, dan pendaftaran PPDB.",
+    "tags": [
+      "WordPress",
+      "Elementor",
+      "PHP",
+      "Education"
+    ],
+    "live": "https://ittihadiyahtanreassona.ponpes.id",
+    "featured": false
+  },
+  {
+    "slug": "jual-beli-besi-tua",
+    "name": "Jatim Utama: scrap-metal and demolition services website",
+    "year": "2026",
+    "description": "Companies clearing assets want a fair price and a safe removal, not an informal scrap dealer. I worked on Jatim Utama's scrap-metal and demolition site with working SMTP contact forms and Open Graph assets.",
+    "description_id": "Perusahaan yang melepas aset ingin harga wajar dan pembongkaran aman, bukan pengepul informal. Saya ikut mengerjakan situs besi tua dan pembongkaran Jatim Utama dengan form kontak SMTP dan aset Open Graph.",
+    "tags": [
+      "WordPress",
+      "Elementor",
+      "PHP",
+      "SMTP",
+      "Company Profile"
+    ],
+    "live": "https://jualbelibesitua.id",
+    "featured": false
+  },
+  {
+    "slug": "karya-yudita-barokah",
+    "name": "Karya Yudita Baroqah: metal-casting and marine spare-part company site",
+    "year": "2026",
+    "description": "Industrial buyers need proof of precision before trusting a parts supplier. I worked on CV Karya Yudita Baroqah's site, which shows its metal casting and marine spare-part work, plus branding and logo assets.",
+    "description_id": "Pembeli industri butuh bukti presisi sebelum percaya pada pemasok suku cadang. Saya ikut mengerjakan situs CV Karya Yudita Baroqah yang menampilkan pengecoran logam dan suku cadang kapal, lengkap dengan aset branding dan logo.",
+    "tags": [
+      "WordPress",
+      "Elementor",
+      "PHP",
+      "Company Profile"
+    ],
+    "live": "https://karyayuditabarokah.web.id",
+    "featured": false
+  },
+  {
+    "slug": "kopi-dari-rumah",
+    "name": "Kopi Dari Rumah: home coffee brand website",
+    "year": "2026",
+    "description": "A home coffee business needed a simple way for customers to see the menu and order. I worked on the Kopi Dari Rumah site, with a coffee menu (iced palm-sugar latte, cappuccino, kopi tubruk) and ordering straight to WhatsApp.",
+    "description_id": "Usaha kopi rumahan butuh cara sederhana agar pelanggan bisa melihat menu dan memesan. Saya ikut mengerjakan situs Kopi Dari Rumah dengan menu kopi (es kopi susu aren, cappuccino, kopi tubruk) dan pemesanan langsung ke WhatsApp.",
+    "tags": [
+      "WordPress",
+      "Elementor",
+      "Astra",
+      "WhatsApp ordering"
+    ],
+    "live": "https://skurniawan.com",
+    "featured": false
+  },
+  {
+    "slug": "louise-pilates",
+    "name": "Louise Pilates: Pilates studio site with account-free booking",
+    "year": "2026",
+    "description": "Boutique studios lose bookings when customers must register and remember a password. On the Webekspres team I built Louise Pilates' site with booking through email verification, no account needed.",
+    "description_id": "Studio butik kehilangan booking saat pelanggan dipaksa daftar dan mengingat password. Bersama tim Webekspres saya membangun situs Louise Pilates dengan booking lewat verifikasi email, tanpa perlu akun.",
+    "tags": [
+      "WordPress",
+      "Booking System",
+      "Email Verification",
+      "Transactional Email",
+      "Responsive Design"
+    ],
+    "live": "https://louisepilates.com",
+    "featured": false
+  },
+  {
+    "slug": "luzins-academy",
+    "name": "Luzins Academy: public-speaking training landing page",
+    "year": "2026",
+    "description": "A public-speaking academy needed a page that sells workshops, not a generic company profile. On the Webekspres team I built the landing page with packages, galleries, video, testimonials, and a WhatsApp CTA.",
+    "description_id": "Akademi public speaking butuh halaman yang menjual workshop, bukan company profile biasa. Bersama tim Webekspres saya membangun landing page dengan paket, galeri, video, testimoni, dan CTA WhatsApp.",
+    "tags": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "TanStack",
+      "Tailwind CSS",
+      "Landing Page"
+    ],
+    "live": "https://www.luzinsworkshop.web.id/",
+    "featured": false
+  },
+  {
+    "slug": "mediaumkm",
+    "name": "MediaUMKM: news portal for Indonesian small businesses",
+    "year": "2026",
+    "description": "Small-business owners need news on financing, policy, and marketing that speaks to them, not general headlines. I worked on MediaUMKM, a news portal with eight UMKM beats, an advertising page, and the press-ethics pages an Indonesian news site is required to publish.",
+    "description_id": "Pelaku UMKM butuh berita soal pembiayaan, kebijakan, dan pemasaran yang relevan untuk mereka, bukan berita umum. Saya ikut mengerjakan MediaUMKM, portal berita dengan delapan rubrik UMKM, halaman pasang iklan, dan halaman etika pers yang wajib dimiliki media siber Indonesia.",
+    "tags": [
+      "WordPress",
+      "PHP",
+      "News portal",
+      "Editorial"
+    ],
+    "live": "https://mediaumkm.com",
+    "featured": false
+  },
+  {
+    "slug": "ptmgc",
+    "name": "MGC: construction and trading company website",
+    "year": "2026",
+    "description": "A construction and trading company needed a site with a serious visual system. On the Webekspres team I built PT Mustika Galuh Cakrawala's site with TanStack Start. The build is done; ptmgc.co.id still shows the registrar page while DNS handover is pending.",
+    "description_id": "Perusahaan konstruksi dan perdagangan butuh situs dengan sistem visual yang serius. Bersama tim Webekspres saya membangun situs PT Mustika Galuh Cakrawala dengan TanStack Start. Build sudah selesai; ptmgc.co.id masih menampilkan halaman registrar karena serah terima DNS belum selesai.",
+    "tags": [
+      "React",
+      "TypeScript",
+      "TanStack Start",
+      "Vite",
+      "Tailwind CSS",
+      "shadcn/ui"
+    ],
+    "live": "",
+    "featured": false
+  },
+  {
+    "slug": "nhm-news",
+    "name": "NHM News: national news portal",
+    "year": "2026",
+    "description": "A national outlet needs politics, law, economy, sports, and regional stories in one fast site. I worked on NHM News, a news portal with headline, photo, and video sections, a popular-stories list, and a full news index.",
+    "description_id": "Media nasional butuh berita politik, hukum, ekonomi, olahraga, dan daerah dalam satu situs yang cepat. Saya ikut mengerjakan NHM News, portal berita dengan bagian headline, foto, dan video, daftar berita terpopuler, dan indeks berita.",
+    "tags": [
+      "WordPress",
+      "PHP",
+      "News portal",
+      "DelikWP"
+    ],
+    "live": "https://nhmnews.id",
+    "featured": false
+  },
+  {
+    "slug": "parking-app",
+    "name": "ParkingApp: Parking Management Application",
+    "year": "2026",
+    "description": "Manual parking check-in and check-out were hard to audit. I built a parking web app that covers entry, exit, reporting, and audit in one flow, without a heavyweight ERP.",
+    "description_id": "Pencatatan parkir masuk dan keluar secara manual sulit diaudit. Saya membangun aplikasi parkir web yang mencakup masuk, keluar, laporan, dan audit dalam satu alur, tanpa ERP yang berat.",
+    "tags": [
+      "PHP"
+    ],
+    "live": "",
+    "featured": false
+  },
+  {
+    "slug": "razka",
+    "name": "Razka: multi-service corporate website",
+    "year": "2026",
+    "description": "A company with many unrelated services risked looking unfocused online. I worked on PT Razka Karya Nusantara's site, which presents entertainment, travel, staffing, consulting, and auto parts as one business, plus an activity log.",
+    "description_id": "Perusahaan dengan banyak lini layanan berisiko terlihat tidak fokus. Saya ikut mengerjakan situs PT Razka Karya Nusantara yang menyajikan hiburan, travel, staffing, konsultan, dan suku cadang sebagai satu bisnis, plus modul dokumentasi kegiatan.",
+    "tags": [
+      "WordPress",
+      "Elementor",
+      "PHP",
+      "Company Profile"
+    ],
+    "live": "https://razka.id",
+    "featured": false
+  },
+  {
+    "slug": "sipadu",
+    "name": "SiPadu: School Facilities Complaint System",
+    "year": "2026",
+    "description": "School facility complaints lived on paper and in chats, and nobody knew whether a repair was queued or done. I built SiPadu so a report is filed once and its status is visible to everyone.",
+    "description_id": "Keluhan fasilitas sekolah tercecer di kertas dan chat, dan tak ada yang tahu apakah perbaikan sudah diantrekan atau selesai. Saya membangun SiPadu agar laporan cukup diajukan sekali dan statusnya terlihat semua pihak.",
+    "tags": [
+      "Laravel",
+      "Tailwind CSS",
+      "MySQL",
+      "PHP"
+    ],
+    "live": "",
+    "featured": false
+  },
+  {
+    "slug": "soraya-spa",
+    "name": "Soraya Spa: in-home massage service website for Batam",
+    "year": "2026",
+    "description": "In-home spa customers need to trust the service and book without friction. I worked on Soraya Spa Massage Batam's site with a treatment menu, coverage area, and a WhatsApp booking flow.",
+    "description_id": "Pelanggan spa panggilan perlu yakin pada layanannya dan bisa memesan tanpa ribet. Saya ikut mengerjakan situs Soraya Spa Massage Batam dengan menu perawatan, area layanan, dan alur booking via WhatsApp.",
+    "tags": [
+      "WordPress",
+      "Elementor",
+      "PHP",
+      "Company Profile"
+    ],
+    "live": "https://sorayaspamassag.com",
+    "featured": false
+  },
+  {
+    "slug": "subulussalam-insan-global",
+    "name": "Subulussalam Insan Global: South Sumatra bus-charter website",
+    "year": "2026",
+    "description": "Groups renting a bus want to see the real fleet and get a quick quote. On the Webekspres team I built Subulussalam Insan Global's site with fleet listings, an on-location gallery, a three-step booking flow, and WhatsApp consultation.",
+    "description_id": "Rombongan yang menyewa bus ingin melihat armada asli dan cepat dapat harga. Bersama tim Webekspres saya membangun situs Subulussalam Insan Global dengan daftar armada, galeri lokasi, alur booking tiga langkah, dan konsultasi WhatsApp.",
+    "tags": [
+      "WordPress",
+      "Elementor",
+      "Astra",
+      "PHP",
+      "Company Profile"
+    ],
+    "live": "https://subulussalaminsanglobal.com",
+    "featured": false
+  },
+  {
+    "slug": "sumbawa-tourism-land",
+    "name": "Sumbawa TourismLand: West Sumbawa land-investment website",
+    "year": "2026",
+    "description": "Foreign buyers hesitate over land ownership and title checks. I worked on a West Sumbawa land-investment site that answers those questions up front: plot catalog, detail pages, guides, and a multilingual UI.",
+    "description_id": "Calon investor asing ragu soal legalitas kepemilikan dan sertifikat tanah. Saya ikut mengerjakan situs investasi lahan Sumbawa Barat yang menjawabnya sejak awal: katalog kavling, halaman detail, panduan, dan UI multibahasa.",
+    "tags": [
+      "WordPress",
+      "Elementor",
+      "TranslatePress",
+      "PHP",
+      "Landing Page"
+    ],
+    "live": "https://sumbawatourismland.com",
+    "featured": false
+  },
+  {
+    "slug": "tatah-banten",
+    "name": "Tatah Banten: city-by-city news portal for Banten",
+    "year": "2026",
+    "description": "Readers across Banten want news from their own city, not only national headlines. I worked on Tatah Banten, a news portal with desks for Serang, Tangerang Raya, Cilegon, Pandeglang, and Lebak, topic beats, and a page for readers to send in stories.",
+    "description_id": "Pembaca di Banten ingin berita dari kotanya sendiri, bukan hanya berita nasional. Saya ikut mengerjakan Tatah Banten, portal berita dengan kanal Serang, Tangerang Raya, Cilegon, Pandeglang, dan Lebak, rubrik topik, dan halaman kirim berita dari pembaca.",
+    "tags": [
+      "WordPress",
+      "PHP",
+      "News portal",
+      "DelikWP"
+    ],
+    "live": "https://tatahbanten.com",
+    "featured": false
+  },
+  {
+    "slug": "terraju",
+    "name": "Terraju: local tourism, UMKM, and destination portal",
+    "year": "2026",
+    "description": "Local tourism and UMKM listings were scattered across chats and one-off posts. On the Webekspres team I developed Terraju, one public directory for destinations, coffee shops, local businesses, and souvenir centers.",
+    "description_id": "Info wisata dan UMKM lokal tercecer di chat dan unggahan lepas. Bersama tim Webekspres saya mengembangkan Terraju, satu direktori publik untuk destinasi, kedai kopi, usaha lokal, dan pusat oleh-oleh.",
+    "tags": [
+      "WordPress",
+      "Elementor",
+      "PHP",
+      "Directory",
+      "Portal"
+    ],
+    "live": "https://terraju.id",
+    "featured": false
+  },
+  {
+    "slug": "triply",
+    "name": "Triply: Bandung travel-experience company website",
+    "year": "2026",
+    "description": "Trips go wrong in the details nobody writes down. On the Webekspres team I built Triply's site with written include and exclude lists, transparent pricing, and WhatsApp enquiry for open trips and private, campus, and corporate groups.",
+    "description_id": "Perjalanan sering bermasalah di detail yang tidak pernah ditulis. Bersama tim Webekspres saya membangun situs Triply dengan daftar include dan exclude tertulis, harga transparan, dan enquiry WhatsApp untuk open trip serta grup private, kampus, dan korporat.",
+    "tags": [
+      "WordPress",
+      "Elementor",
+      "Astra",
+      "PHP",
+      "Company Profile"
+    ],
+    "live": "https://triply.co.id",
+    "featured": false
+  },
+  {
+    "slug": "webekspres-cicd",
+    "name": "Webekspres CI/CD platform: runners, CI images, and pitwall",
+    "year": "2026",
+    "description": "On GitHub the runner queue is spread across repositories, and a job that hangs without failing shows up nowhere. On the Webekspres team I built the shared delivery layer: reusable build and deploy workflows, public CI images for PHP, Node, Python, and Flutter rebuilt every month, and pitwall, a Go terminal dashboard for runners, ARC pods, and the job queue across 41 repositories.",
+    "description_id": "Di GitHub, antrean runner tersebar di tiap repo, dan job yang menggantung tanpa gagal tidak terlihat sama sekali. Bersama tim Webekspres saya membangun lapisan delivery bersama: workflow build dan deploy yang bisa dipakai ulang, image CI publik untuk PHP, Node, Python, dan Flutter yang dibangun ulang tiap bulan, serta pitwall, dashboard terminal Go untuk runner, pod ARC, dan antrean job di 41 repo.",
+    "tags": [
+      "GitHub Actions",
+      "Docker",
+      "Kubernetes",
+      "Go"
+    ],
+    "live": "",
+    "featured": false
+  },
+  {
+    "slug": "renshuu",
+    "name": "Renshuu web",
+    "year": "2025",
+    "description": "SMKN 1 Karawang students needed one place to find jobs. During PKL at CV Smartplus, my team and I built Renshuu, a job-search web app, against the company's brief and internship deadlines.",
+    "description_id": "Siswa SMKN 1 Karawang butuh satu tempat untuk mencari lowongan. Saat PKL di CV Smartplus, saya dan tim membangun Renshuu, aplikasi pencarian kerja, sesuai brief perusahaan dan tenggat magang.",
+    "tags": [
+      "React",
+      "Laravel"
+    ],
+    "live": "",
+    "featured": false
+  },
+  {
+    "slug": "spacelab",
+    "name": "Spacelab: Integrated School Management",
+    "year": "2025",
+    "description": "School schedules collided every semester: double-booked rooms and overlapping teachers. I built SpaceLab to catch those conflicts before a schedule goes public.",
+    "description_id": "Jadwal sekolah selalu bentrok tiap semester: ruang terpakai ganda dan guru tumpang tindih. Saya membangun SpaceLab untuk menangkap bentrokan itu sebelum jadwal diumumkan.",
+    "tags": [
+      "Laravel",
+      "PHP",
+      "JavaScript"
+    ],
+    "live": "",
+    "featured": false
+  }
+]

@@ -1,130 +1,63 @@
 # Strategi Data
 
-Keputusan arsitektur data untuk website vs terminal portfolio.
+Website adalah sumber utama. Aplikasi terminal membaca data yang sama, jadi perubahan di website langsung terlihat di terminal.
 
-## Konteks
+## Alur
 
-Ekosistem portfolio mencakup:
-
-- **Website** (`habibiahmada.dev`) — Next.js di Vercel, data dari Supabase
-- **CLI** (`npx habibiahmada`) — Go TUI, data lokal
-- **SSH** (`ssh ssh.habibiahmada.dev`) — Go TUI yang sama, data di server
-
-## Opsi yang Dibahas
-
-### Opsi A — Data Dibundel di Go (Dipilih untuk v1)
-
-```
-Go binary
-├── TUI
-└── Portfolio data
+```mermaid
+flowchart TD
+  Buka[Aplikasi dibuka] --> Tampil[Tampilkan salinan offline]
+  Tampil --> Ambil{API website menjawab?}
+  Ambil -->|ya| Ganti[Ganti dengan data terbaru]
+  Ambil -->|tidak| Tetap[Tetap pakai salinan offline]
+  Tetap -->|tekan R| Ambil
 ```
 
-| Kelebihan | Kekurangan |
-|-----------|------------|
-| Sangat sederhana | Setiap perubahan portfolio perlu release binary baru |
-| Cepat | |
-| Tidak butuh API | |
-| Bisa offline setelah binary tersedia | |
-| SSH tidak perlu akses Supabase | |
+Batas waktu pengambilan adalah 8 detik. Kalau hanya sertifikat yang gagal, proyek tetap diperbarui dan sertifikat memakai salinan offline.
 
-### Opsi B — TUI Fetch dari API (Tidak dipilih v1)
+## Dua jenis data
 
-```
-Go TUI → HTTPS → Vercel API → Supabase
-```
+### 1. Ikut website secara otomatis
 
-| Kelebihan | Kekurangan |
-|-----------|------------|
-| Update portfolio langsung muncul | Butuh internet |
-| Tidak perlu rebuild untuk setiap perubahan konten | API bisa down |
-| | Arsitektur lebih kompleks |
-| | SSH TUI bergantung API |
+| Data | Endpoint |
+|------|----------|
+| Proyek | `/api/public/terminal/projects` |
+| Studi kasus | `/api/public/case-studies` |
+| Sertifikat | `/api/public/certificates` |
+| Open source | `/api/public/terminal/open-source` |
 
-**Keputusan v1:** Opsi A. Portfolio tidak berubah setiap jam; release baru saat menambah project bukan masalah.
+Pengambilnya ada di `internal/data/loader.go`. Salinan offline ada di `internal/data/snapshot/*.json` dan ditanam ke binary lewat `go:embed`.
 
-## Data Flow per Interface
+### 2. Ditulis di repo ini
 
-```
-Website ───────► Supabase ◄──── Telegram Agent
-                    ▲
-                    │
-              (blog automation)
+Data berikut tidak punya endpoint. Kalau website berubah, ubah juga di sini:
 
-CLI ───────────► Bundled portfolio data (internal/data/)
-SSH ───────────► Bundled portfolio data (sama)
-```
+| Data | File di sini | Sumber di website |
+|------|--------------|-------------------|
+| Profil dan kontak | `profile.go`, `socials.go` | `lib/site-metadata.ts` |
+| Pengalaman dan pendidikan | `experience.go` | `components/sections/about-timeline.tsx` |
+| Skill | `skills.go` | `components/sections/about-tech-stack.tsx` |
+| Layanan | `services.go` | `components/sections/services.tsx` |
+| Cara kerja | `process.go` | `components/sections/process.tsx` |
+| Sekolah, tim, liputan | `companies.go`, `press.go` | `lib/data/home.ts` |
 
-CLI tidak perlu melalui Supabase.
+## Memperbarui salinan offline
 
-## Alternatif Source of Truth (Dibahas, Bukan v1 Terminal)
-
-Konsep awal single source dengan JSON files:
-
-```
-portfolio/
-├── data/
-│   ├── profile.json
-│   ├── projects.json
-│   ├── skills.json
-│   └── experience.json
-├── web/
-└── cli/
+```bash
+make sync-data
+make test
 ```
 
-Website dan CLI membaca `data/*.json`. Untuk terminal v1, data di-embed sebagai Go structs/constants di `internal/data/`.
+Perintah ini mengambil keempat daftar dari website lalu menulis ulang file JSON. Kalau ada satu daftar yang gagal atau kosong, tidak ada file yang diubah.
 
-## Model Data Go (Contoh)
+Jalankan setelah perubahan di website sudah live, lalu ikutkan hasilnya dalam rilis berikutnya. Pengguna yang online tidak perlu menunggu rilis itu.
 
-```go
-type Project struct {
-    Name        string
-    Description string
-    Stack       []string
-    GitHub      string
-    Live        string
-}
+## Mencoba API lain
 
-var Projects = []Project{
-    {
-        Name:        "Renshuu",
-        Description: "Japanese learning platform",
-        Stack:       []string{"Laravel", "React", "Inertia"},
-    },
-    // SmartFarm AI, CultureConnect, Spacelab, ...
-}
+```bash
+PORTFOLIO_API_URL=http://localhost:3000 make dev
 ```
 
-## Supabase Schema (Website — Referensi)
+## Kenapa begini
 
-| Tabel | Contoh field |
-|-------|--------------|
-| projects | id, slug, name, description, thumbnail, github_url, live_url, featured, created_at |
-| skills | — |
-| experiences | — |
-| certificates | — |
-| articles | — |
-| social_links | — |
-| profile | — |
-
-## Failure Isolation
-
-| Supabase down | Website mungkin terdampak; CLI & SSH tetap jalan |
-| Vercel down | Website down; CLI & SSH tetap jalan |
-| EC2 down | Website & CLI tetap jalan; SSH down |
-
-## Evolusi Masa Depan
-
-Sinkronisasi penuh via Portfolio API ke Supabase dimungkinkan:
-
-```
-                    Supabase
-                       │
-                  Portfolio API
-                       │
-          ┌────────────┼────────────┐
-          │            │            │
-       Next.js        CLI          SSH
-```
-
-Belum diimplementasi di v1 terminal.
+Versi awal menulis semua data di kode Go. Akibatnya setiap perubahan butuh rilis baru, dan isi terminal lama-lama berbeda dari website. API menghilangkan perbedaan itu, sedangkan salinan offline menjaga aplikasi tetap jalan saat website atau internet mati.

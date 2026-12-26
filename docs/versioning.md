@@ -1,52 +1,22 @@
-# Semantic Versioning
+# Versi
 
-Panduan versi untuk **habibiahmada-terminal**.
+Proyek ini memakai [Semantic Versioning](https://semver.org/): `MAJOR.MINOR.PATCH`. Tag git dan versi npm selalu sama, misalnya tag `v1.0.1` untuk npm `1.0.1`.
 
-## Skema
+| Kenaikan | Contoh | Kapan |
+|----------|--------|-------|
+| `PATCH` | `v1.0.0 → v1.0.1` | Perbaikan bug, teks, atau salinan data offline |
+| `MINOR` | `v1.0.0 → v1.1.0` | Halaman atau fitur baru |
+| `MAJOR` | `v1.0.0 → v2.0.0` | Cara pasang berubah, nama package berubah, atau perilaku lama hilang |
 
-Proyek ini mengikuti [Semantic Versioning](https://semver.org/) / **`MAJOR.MINOR.PATCH`**.
+## Perubahan data
 
-```
-MAJOR.MINOR.PATCH
-  │      │      │
-  │      │      └─ PATCH — bugfix, tidak merubah behavior
-  │      └──────── MINOR — fitur baru, backward-compatible
-  └─────────────── MAJOR — breaking change
-```
+Proyek, studi kasus, sertifikat, dan open source tidak butuh rilis baru, karena aplikasi mengambilnya dari website. Rilis hanya dibutuhkan untuk memperbarui salinan offline dan data yang ditulis di repo ini, seperti skill dan pengalaman. Lihat [data-strategy.md](data-strategy.md).
 
-## Aturan untuk Proyek Ini
+## Sebelum rilis
 
-| Kenaikan | Contoh | Kapan dipakai |
-|----------|--------|---------------|
-| `PATCH` | `v1.0.0 → v1.0.1` | Fix bug, update dokumentasi, perubahan kecil data portfolio (judul/deskripsi) |
-| `MINOR` | `v1.0.0 → v1.1.0` | Fitur TUI baru, tambah project, tambah screen, tambah komponen |
-| `MAJOR` | `v1.0.0 → v2.0.0` | Breaking change: ganti prompt/UX, ganti cara install binary, ganti nama npm package |
+- [ ] `make sync-data` sudah dijalankan dan hasilnya ikut commit
+- [ ] `make lint` lulus
+- [ ] CI di `main` hijau
+- [ ] Catatan rilis sudah ditulis
 
-## Tag & npm
-
-- Tag git dan versi npm **selalu sinkron** — tag `v1.0.1` → npm version `1.0.1`.
-- Tag dipush untuk memicu release workflow (`v*`).
-  ```bash
-  git tag v1.1.0
-  git push origin v1.1.0
-  ```
-- Workflow `release.yml` → build → `npm publish` + GitHub Release.
-
-## Checklist Sebelum Release
-
-- [ ] Working tree bersih (perubahan sudah commit)
-- [ ] `make lint` lulus (fmt, vet, test)
-- [ ] CI hijau (`.github/workflows/ci.yml`)
-- [ ] Semua binary test lokal (`bash scripts/release.sh`)
-- [ ] `CHANGELOG` / release notes berisi perubahan (generated otomatis oleh workflow)
-
-## Perubahan Data → MINOR
-
-Karena data v1 **dibundel di binary**, setiap perubahan portfolio (tambah/ubah project, skill, experience) adalah **fitur baru** bagi end user → `MINOR`.
-
-> Deadline pembuatan data: perubahan yg sifatnya hanya typo/koreksi → `PATCH`.
-
-## Referensi
-
-- [deployment.md](deployment.md) — alur release end-to-end
-- [task-list.md](task-list.md) — roadmap & status
+Langkah lengkapnya ada di [deployment.md](deployment.md).

@@ -9,8 +9,8 @@ func GetWorkExperience() []ExperienceWork {
 			Company:  "PT Webekspres Teknologi Indonesia",
 			Location: "Karawang · On site",
 			Details: []string{
-				"Client sites, news portals, and catalogs, plus my part in MIRU, HK GOLD VIP, and JepangKu.",
-				"Owned features end to end, from brief to deploy, and built the team's shared CI/CD platform.",
+				"28 client projects: company sites, news portals, and catalogs, plus my part in MIRU, HK GOLD VIP, and JepangKu.",
+				"Worked across web, mobile, and API, and built the team's shared CI/CD platform.",
 			},
 		},
 		{
@@ -42,8 +42,8 @@ func GetWorkExperience() []ExperienceWork {
 			Location: "Karawang · Remote",
 			Badge:    "",
 			Details: []string{
-				"Full-stack intern on internal company web projects.",
-				"Shipped features end to end with modern stacks.",
+				"Built Renshuu, a job-search web app for SMKN 1 Karawang students, during my PKL internship.",
+				"Features end to end, from database to UI.",
 			},
 		},
 	}
@@ -56,7 +56,7 @@ func GetEducation() []ExperienceEducation {
 			Period:      "2023 - 2026",
 			Title:       "Software Engineering",
 			School:      "SMK Negeri 1 Karawang",
-			Description: "Software development, programming, systems, and networking. Active in tech projects and competitions.",
+			Description: "Programming, systems, and networking. Built E-Vote, the digital election system the school used for OSIS voting.",
 		},
 		{
 			Period:      "2020 - 2023",

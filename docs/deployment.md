@@ -1,204 +1,56 @@
-# Deployment
+# Rilis ke npm
 
-> **Catatan:** server SSH (`ssh ssh.habibiahmada.dev`) dihentikan pada 21 November 2026 bersama instance EC2-nya. Satu-satunya jalur terminal sekarang `npx habibiahmada`. Bagian SSH di bawah disimpan sebagai riwayat desain; kode `cmd/ssh` masih ada tetapi tidak di-deploy.
+Aplikasi dirilis sebagai package [`habibiahmada`](https://www.npmjs.com/package/habibiahmada). Rilis berjalan otomatis saat tag `v*` di-push.
 
-Panduan deployment CLI (npm) dan SSH (EC2).
-
-## CLI — npm Distribution
-
-### npm Package Structure
-
-```
-npm/
-├── package.json
-├── index.js
-└── bin/
-    ├── habibiahmada-linux-amd64
-    ├── habibiahmada-linux-arm64
-    ├── habibiahmada-darwin-x64
-    ├── habibiahmada-darwin-arm64
-    └── habibiahmada-win-x64.exe
+```mermaid
+flowchart LR
+  Tag[Tag v*] --> Test[Test dan vet] --> Build[Build 5 platform] --> npm[Publish npm] --> GH[GitHub Release]
 ```
 
-### Flow
+## Langkah
 
-```
-npx habibiahmada
-    → npm package
-    → deteksi OS + architecture
-    → jalankan Go binary
-    → Bubble Tea → TUI
-```
+1. Samakan salinan offline dengan website, lalu periksa semuanya:
 
-### Build Output
+   ```bash
+   make sync-data
+   make lint
+   ```
 
-`scripts/build.sh` menghasilkan:
+2. Pilih nomor versi berdasarkan [versioning.md](versioning.md).
+3. Gabungkan perubahan ke `main` lewat pull request.
+4. Buat annotated tag dari `main`, lalu push:
 
-```
-dist/
-├── habibiahmada-linux-x64
-├── habibiahmada-linux-arm64
-├── habibiahmada-darwin-x64
-├── habibiahmada-darwin-arm64
-└── habibiahmada-win-x64.exe
-```
+   ```bash
+   git tag -a vX.Y.Z -F catatan-rilis.md
+   git push origin vX.Y.Z
+   ```
 
-`scripts/release.sh` memasukkan binary dari `dist/` ke `npm/bin/`.
+5. Pantau workflow `release.yml`, lalu coba hasilnya:
 
-## CI/CD — GitHub Actions
+   ```bash
+   npx habibiahmada@latest
+   ```
 
-### Release CLI (release.yml)
+Workflow membutuhkan secret `NPM_TOKEN` di pengaturan repo.
 
-Trigger: git tag (contoh `v1.0.0`)
+## Nama binary
 
-```
-Git tag
-   │
-   ▼
-GitHub Actions
-   ├── Go test
-   ├── Go build
-   ├── Build Linux
-   ├── Build macOS
-   ├── Build Windows
-   │
-   ▼
-npm publish
-```
+`scripts/build.sh` menghasilkan file berikut di `dist/`:
 
-### Deploy SSH (deploy.yml)
+| Platform | File |
+|----------|------|
+| Linux x64 | `habibiahmada-linux-amd64` |
+| Linux arm64 | `habibiahmada-linux-arm64` |
+| macOS Intel | `habibiahmada-darwin-x64` |
+| macOS Apple Silicon | `habibiahmada-darwin-arm64` |
+| Windows x64 | `habibiahmada-win-x64.exe` |
 
-```
-Git push → GitHub Actions → Deploy → EC2
-```
+Linux x64 memakai nama `amd64` karena npm pernah menghilangkan file ELF yang berakhiran `linux-x64`.
 
-## SSH — AWS EC2
+## CI
 
-### Build
+`ci.yml` memeriksa format, vet, test Go, test pembungkus npm, dan build.
 
-```bash
-go build ./cmd/ssh
-# output: habibiahmada-ssh
-```
+## SSH (dihentikan)
 
-### Layout di Server
-
-```
-AWS EC2
-│
-├── /opt/habibiahmada/
-│   ├── habibiahmada-ssh
-│   ├── portfolio-ssh.service   # salinan unit (sumber: deploy/portfolio-ssh.service)
-│   └── .ssh/
-│       └── term_info_ed25519   # Wish SSH host key (di-generate otomatis saat deploy)
-│
-└── systemd
-    └── portfolio-ssh.service
-```
-
-Systemd menjalankan SSH application (Wish + Go TUI).
-
-### Artefak Deployment
-
-| File | Isi |
-|------|-----|
-| `.github/workflows/deploy.yml` | CI: build `cmd/ssh` → scp ke EC2 → install unit → restart (+ cek port 22) |
-| `deploy/portfolio-ssh.service` | systemd unit (WorkingDirectory `/opt/habibiahmada`) |
-| `scripts/deploy-ssh.sh` | Deploy manual dari mesin lokal (tanpa GitHub Actions) |
-
-### CI Secrets yang dibutuhkan (`deploy.yml`)
-
-| Secret | Deskripsi |
-|--------|-----------|
-| `EC2_HOST` | IP / hostname EC2 |
-| `EC2_USER` | SSH username (mis. `ubuntu`) |
-| `EC2_SSH_KEY` | Isi private key SSH (pastikan public key ada di `~/.ssh/authorized_keys` server) |
-| `EC2_PORT` | Port SSH **admin** (bukan Wish). Default workflow: `2223` (admin sshd). Wish portfolio listen di `:22`. |
-| `EC2_INSTANCE_ID` | Instance ID untuk cek state EC2 (AWS API) |
-| `AWS_ACCESS_KEY_ID` | IAM key dengan `ec2:DescribeInstances` |
-| `AWS_SECRET_ACCESS_KEY` | Secret IAM matching |
-
-Deploy dipicu otomatis saat push ke `main` atau tag `v*`, manual via **Actions → Deploy SSH Server**, atau **scheduled catch-up** (07:05 / 13:05 / 20:05 WIB) jika EC2 sempat mati saat merge.
-
-Workflow mengecek state EC2 via AWS (`EC2_INSTANCE_ID`). Jika instance **stopped**, job berhenti tanpa error dan menunggu jadwal berikutnya. Saat scheduled run, deploy hanya jalan jika commit `main` belum tercatat di `/opt/habibiahmada/.deployed-sha` di server.
-
-### DNS — subdomain SSH (`ssh.habibiahmada.dev`)
-
-Apex `habibiahmada.dev` dipakai website (Cloudflare → Vercel). SSH publik memakai **subdomain terpisah** agar port 22 tidak bentrok dengan proxy Cloudflare.
-
-Tambahkan di **Cloudflare DNS** (zone `habibiahmada.dev`):
-
-| Type | Name | Content | Proxy |
-|------|------|---------|-------|
-| A | `ssh` | `52.55.210.120` (EC2 public IP) | **DNS only** (grey cloud) |
-
-Verifikasi:
-
-```bash
-dig +short ssh.habibiahmada.dev A    # harus mengembalikan IP EC2, bukan 104.x/172.x Cloudflare
-ssh ssh.habibiahmada.dev             # langsung masuk TUI portfolio
-```
-
-Perintah publik: `ssh ssh.habibiahmada.dev` (tanpa username — Wish menangani session).
-
-### Host Key Wish
-
-Server Wish butuh key host di `.ssh/term_info_ed25519` (relatif ke CWD = `/opt/habibiahmada`).
-`scripts/deploy-ssh.sh` meng-generate-nya otomatis bila belum ada:
-
-```bash
-ssh-keygen -t ed25519 -f .ssh/term_info_ed25519 -N "" -C "wish-portfolio@habibiahmada.dev"
-```
-
-> Sama halnya dengan SSH server Linux, key Wish **jangan pernah di-commit ke git** (sudah masuk `.gitignore` melalui `/.ssh/`). Regenerate sesekali sebagai rotasi key.
-
-### Wish Stack
-
-```
-User → ssh ssh.habibiahmada.dev → EC2 :22 → Wish → Bubble Tea → Go TUI
-```
-
-TUI identik dengan versi npx.
-
-## EC2 — Shared Workload
-
-EC2 menjalankan dua workload:
-
-| Workload | Fungsi |
-|----------|--------|
-| Telegram Agent | Finance, News, Blog Automation |
-| SSH Portfolio | Go TUI via Wish |
-
-Scheduler: EC2 dinyalakan 3× sehari untuk Telegram Agent. SSH portfolio tersedia saat EC2 ON.
-
-## Migrasi EC2 → VPS
-
-```
-AWS EC2 → migration → VPS
-                         ├── Telegram Agent
-                         └── SSH Portfolio
-```
-
-Konsep aplikasi Go TUI tidak berubah.
-
-## Cloudflare & Website (Referensi)
-
-Website deployment terpisah:
-
-```
-Browser → Cloudflare → Vercel → Next.js → Supabase
-```
-
-Domain: `habibiahmada.dev`
-
-DNS di Cloudflare diarahkan ke Vercel.
-
-## Recruiter-Facing Commands
-
-| Channel | Command |
-|---------|---------|
-| Website | `https://habibiahmada.dev` |
-| Terminal (local) | `npx habibiahmada` |
-| Terminal (remote) | `ssh ssh.habibiahmada.dev` |
-
-Portfolio project ini sendiri dapat menjadi entry portfolio: *"Interactive CLI Portfolio built with Go/Bubble Tea"*.
+Server SSH di AWS EC2 dimatikan pada 21 November 2026. Kode `cmd/ssh`, `scripts/build-ssh.sh`, dan `deploy/portfolio-ssh.service` masih ada tetapi tidak dipakai. Alasannya ada di [npx-vs-ssh.md](npx-vs-ssh.md).

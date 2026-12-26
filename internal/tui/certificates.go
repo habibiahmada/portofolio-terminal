@@ -32,7 +32,7 @@ func (m *App) renderCertificatesContent() string {
 		lines = append(lines, styles.PrimaryText.Render("★ Featured Honors & Awards"))
 		for _, p := range pinned {
 			badge := styles.BadgeAccentStyle.Render("[Award]")
-			meta := styles.MutedStyle.Render(p.Issuer + " · " + p.Date)
+			meta := styles.MutedStyle.Render(p.Issuer + certYearSuffix(p.Date))
 			wrapped := components.WrapText(p.Name, cw-12)
 			if len(wrapped) == 0 {
 				wrapped = []string{p.Name}
@@ -57,7 +57,10 @@ func (m *App) renderCertificatesContent() string {
 
 	for i, c := range rest {
 		issuerTag := styles.BadgeStyle.Render(fmt.Sprintf("[%-10s]", c.Issuer))
-		date := styles.MutedStyle.Render("[" + c.Date + "]")
+		date := ""
+		if c.Date != "" {
+			date = styles.MutedStyle.Render("["+c.Date+"]") + " "
+		}
 
 		name := c.Name
 		if idx := strings.Index(name, ": "); idx != -1 && strings.EqualFold(name[:idx], c.Issuer) {
@@ -73,7 +76,7 @@ func (m *App) renderCertificatesContent() string {
 			wrapped = []string{name}
 		}
 
-		firstLine := fmt.Sprintf("  %2d. %s %s %s", i+1, issuerTag, date, styles.NormalStyle.Render(wrapped[0]))
+		firstLine := fmt.Sprintf("  %2d. %s %s%s", i+1, issuerTag, date, styles.NormalStyle.Render(wrapped[0]))
 		lines = append(lines, firstLine)
 		for _, extra := range wrapped[1:] {
 			lines = append(lines, fmt.Sprintf("                      %s", styles.NormalStyle.Render(extra)))
@@ -81,4 +84,11 @@ func (m *App) renderCertificatesContent() string {
 	}
 
 	return strings.Join(lines, "\n")
+}
+
+func certYearSuffix(year string) string {
+	if year == "" {
+		return ""
+	}
+	return " · " + year
 }

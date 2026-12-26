@@ -49,11 +49,12 @@ type apiCaseStudySection struct {
 }
 
 type apiCertificate struct {
-	Title    string   `json:"title"`
-	Org      string   `json:"org"`
-	Pages    []string `json:"pages"`
-	Thumb    string   `json:"thumb"`
-	IsPinned bool     `json:"is_pinned"`
+	Title       string   `json:"title"`
+	Org         string   `json:"org"`
+	Description string   `json:"description"`
+	Pages       []string `json:"pages"`
+	Thumb       string   `json:"thumb"`
+	IsPinned    bool     `json:"is_pinned"`
 }
 
 type apiOpenSource struct {
@@ -71,7 +72,7 @@ type apiOpenSource struct {
 	ForkOf      string   `json:"fork_of"`
 }
 
-var yearInTitle = regexp.MustCompile(`20\d{2}`)
+var certYear = regexp.MustCompile(`20\d{2}`)
 
 // APIBase returns the portfolio site origin (override with PORTFOLIO_API_URL).
 func APIBase() string {
@@ -82,6 +83,8 @@ func APIBase() string {
 }
 
 // FetchPortfolio loads projects, case studies, and certificates in parallel.
+// Certificates are optional: if they fail, the result has none and SetLiveData
+// keeps the current list.
 func FetchPortfolio() ([]Project, []CaseStudy, []Certificate, error) {
 	ctx, cancel := context.WithTimeout(context.Background(), fetchTimeout)
 	defer cancel()
@@ -138,7 +141,6 @@ func FetchPortfolio() ([]Project, []CaseStudy, []Certificate, error) {
 		defer wg.Done()
 		var rows []apiCertificate
 		if err := getJSON(ctx, certificatesPath, &rows); err != nil {
-			setErr(fmt.Errorf("certificates: %w", err))
 			return
 		}
 		mu.Lock()
@@ -241,8 +243,8 @@ func mapAPICertificates(rows []apiCertificate) []Certificate {
 		}
 		out = append(out, Certificate{
 			Name:   row.Title,
-			Issuer: row.Org,
-			Date:   extractCertYear(row.Title),
+			Issuer: issuerName(row.Org),
+			Date:   extractCertYear(row.Title, row.Description),
 			URL:    url,
 			Pinned: row.IsPinned,
 		})
@@ -250,11 +252,40 @@ func mapAPICertificates(rows []apiCertificate) []Certificate {
 	return out
 }
 
-func extractCertYear(title string) string {
-	if match := yearInTitle.FindString(title); match != "" {
-		return match
+// issuerNames maps the website's issuer keys to names people recognise.
+var issuerNames = map[string]string{
+	"alibaba-cloud":             "Alibaba Cloud",
+	"aws":                       "AWS",
+	"codepolitan":               "Codepolitan",
+	"coding-camp-best-capstone": "Coding Camp",
+	"coding-camp-certificate":   "Coding Camp",
+	"dibimbing":                 "Dibimbing.id",
+	"dicoding":                  "Dicoding",
+	"digitalent":                "Digitalent",
+	"google":                    "Google",
+	"hacktiv8":                  "Hacktiv8",
+	"ibm":                       "IBM",
+	"intel":                     "Intel",
+	"kemnaker":                  "Kemnaker",
+	"my-skills":                 "MySkills",
+	"pertamina":                 "Pertamina",
+	"web3-hackquest":            "Web3 HackQuest",
+}
+
+func issuerName(org string) string {
+	if name, ok := issuerNames[org]; ok {
+		return name
 	}
-	return ""
+	return org
+}
+
+// extractCertYear returns the first year in the title, then in the
+// description. The API has no date field, so most certificates have none.
+func extractCertYear(title, description string) string {
+	if year := certYear.FindString(title); year != "" {
+		return year
+	}
+	return certYear.FindString(description)
 }
 
 // FetchOpenSource loads the open source list. Callers treat an error as
@@ -267,6 +298,14 @@ func FetchOpenSource() ([]OpenSourceProject, error) {
 	if err := getJSON(ctx, openSourcePath, &rows); err != nil {
 		return nil, fmt.Errorf("open source: %w", err)
 	}
+	out := mapAPIOpenSource(rows)
+	if len(out) == 0 {
+		return nil, fmt.Errorf("open source: empty response")
+	}
+	return out, nil
+}
+
+func mapAPIOpenSource(rows []apiOpenSource) []OpenSourceProject {
 	out := make([]OpenSourceProject, 0, len(rows))
 	for _, row := range rows {
 		if row.Name == "" || row.RepoURL == "" {
@@ -287,8 +326,5 @@ func FetchOpenSource() ([]OpenSourceProject, error) {
 			ForkOf:      row.ForkOf,
 		})
 	}
-	if len(out) == 0 {
-		return nil, fmt.Errorf("open source: empty response")
-	}
-	return out, nil
+	return out
 }

@@ -1,4 +1,4 @@
-.PHONY: build build-ssh clean dev test vet lint fmt
+.PHONY: sync-data build build-ssh clean dev test vet lint fmt
 
 # Default target: build all binaries.
 all: build
@@ -18,6 +18,10 @@ dev:
 # Run the SSH server locally for development.
 dev-ssh:
 	go run ./cmd/ssh
+
+# Refresh the offline portfolio data from the live website.
+sync-data:
+	go run ./cmd/sync-data
 
 # Run all tests.
 test:

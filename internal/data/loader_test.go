@@ -79,6 +79,43 @@ func TestFetchPortfolio(t *testing.T) {
 	}
 }
 
+func TestFetchPortfolioKeepsProjectsWhenCertificatesFail(t *testing.T) {
+	mux := http.NewServeMux()
+	mux.HandleFunc(terminalProjectsPath, func(w http.ResponseWriter, r *http.Request) {
+		_ = json.NewEncoder(w).Encode(map[string]any{
+			"success": true,
+			"data":    []apiProject{{Slug: "e-vote", Name: "E-Vote"}},
+		})
+	})
+	mux.HandleFunc(caseStudiesPath, func(w http.ResponseWriter, r *http.Request) {
+		_ = json.NewEncoder(w).Encode(map[string]any{
+			"success": true,
+			"data":    []apiCaseStudy{{Slug: "e-vote", Hero: "Hero"}},
+		})
+	})
+	mux.HandleFunc("/api/public/certificates", func(w http.ResponseWriter, r *http.Request) {
+		w.WriteHeader(http.StatusInternalServerError)
+	})
+
+	srv := httptest.NewServer(mux)
+	defer srv.Close()
+	t.Setenv("PORTFOLIO_API_URL", srv.URL)
+
+	projects, caseStudies, certificates, err := FetchPortfolio()
+	if err != nil {
+		t.Fatalf("certificate failure should not fail the sync: %v", err)
+	}
+	if len(projects) != 1 || projects[0].Slug != "e-vote" {
+		t.Fatalf("unexpected projects: %+v", projects)
+	}
+	if len(caseStudies) != 1 || caseStudies[0].Slug != "e-vote" {
+		t.Fatalf("unexpected case studies: %+v", caseStudies)
+	}
+	if len(certificates) != 0 {
+		t.Fatalf("expected no certificates, got %+v", certificates)
+	}
+}
+
 func TestGetCaseStudyLiveStore(t *testing.T) {
 	t.Cleanup(func() {
 		storeMu.Lock()
