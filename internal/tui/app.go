@@ -248,6 +248,7 @@ func (m *App) fetchPortfolioCmd() tea.Cmd {
 func (m *App) applyLivePortfolio() {
 	m.projects = sanitize.Projects(data.GetProjects())
 	m.certificates = sanitize.Certificates(data.GetCertificates())
+	m.profile = sanitize.Profile(data.GetProfile())
 	if m.selectedProject >= len(m.projects) {
 		m.selectedProject = 0
 	}

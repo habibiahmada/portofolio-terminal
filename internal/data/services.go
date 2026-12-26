@@ -6,32 +6,32 @@ func GetServices() []Service {
 		{
 			Number:      "01",
 			Category:    "Design",
-			Title:       "Web Design & Mobile-First",
-			Description: "Translating ideas into pixel-perfect responsive interfaces. Wireframes to production-ready layouts that feel intuitive on every device.",
+			Title:       "Responsive web design",
+			Description: "I lay pages out phone-first, then scale them up. Wireframes end up as real pages in code, not a Figma file nobody ships.",
 		},
 		{
 			Number:      "02",
 			Category:    "Engineering",
-			Title:       "Frontend Development",
-			Description: "High-quality UIs with React & Next.js. Clean components, reusable logic, and fluid state management.",
+			Title:       "Frontend in React and Next.js",
+			Description: "Small components, state kept close to where it is used, and loading, empty, and error states written before launch.",
 		},
 		{
 			Number:      "03",
 			Category:    "Performance",
-			Title:       "Web Performance",
-			Description: "Core Web Vitals optimization for instant load. SEO-ready architecture that ranks and converts.",
+			Title:       "Performance and SEO basics",
+			Description: "I check pages on a mid-range phone and fix what slows them down: image weight, JavaScript size, and metadata search engines can read.",
 		},
 		{
 			Number:      "04",
 			Category:    "Backend",
-			Title:       "APIs & Databases",
-			Description: "Robust REST APIs, relational databases, and secure auth systems built to scale with your product.",
+			Title:       "APIs and databases",
+			Description: "REST APIs in Laravel or Node.js on relational databases, with validation at the boundary and roles that match who really uses the app.",
 		},
 		{
 			Number:      "05",
 			Category:    "DevOps",
-			Title:       "CI/CD & Deployment",
-			Description: "Automated pipelines, container-ready apps, serverless hosting, and zero-downtime production deploys.",
+			Title:       "Deployment",
+			Description: "Git-based deploys to Vercel, shared hosting, or a VPS with Docker, with preview builds so feedback lands before production.",
 		},
 	}
 }

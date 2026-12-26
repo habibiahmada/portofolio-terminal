@@ -1,0 +1,572 @@
+[
+  {
+    "title": "AWS Certified AI Practitioner",
+    "org": "aws",
+    "description": "AWS certification (AIF-C01) passed on 28 November 2026 with a scaled score of 806, where 700 is the pass mark, meeting competencies in every domain: AI and ML fundamentals, generative AI, applications of foundation models, responsible AI, and security, compliance, and governance for AI solutions. Valid until 28 November 2029.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/aws/aws-certified-ai-practitioner/aws-certified-ai-practitioner.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/aws/aws-certified-ai-practitioner/aws-certified-ai-practitioner.webp",
+    "is_pinned": true
+  },
+  {
+    "title": "Best Capstone Project — Coding Camp 2025",
+    "org": "coding-camp-best-capstone",
+    "description": "Awarded for the CultureConnect team's capstone project, recognized in the Top 15 Best Capstone Projects at Coding Camp powered by DBS Foundation 2025. The project showcased full-stack development skills and collaborative teamwork.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/coding-camp-best-capstone/coding-camp-2025-smk-best-capstone-project-fs002d5y0001.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/coding-camp-best-capstone/coding-camp-2025-smk-best-capstone-project-fs002d5y0001.webp",
+    "is_pinned": true
+  },
+  {
+    "title": "Coding Camp 2025 — Certificate of Completion",
+    "org": "coding-camp-certificate",
+    "description": "Certificate of completion for the Full-Stack Development program at Coding Camp powered by DBS Foundation 2025. The program covered modern web development technologies, cloud computing, and team-based project delivery.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/coding-camp-certificate/coding-camp-2025-certificate-fs002d5y0001-page-1.webp",
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/coding-camp-certificate/coding-camp-2025-certificate-fs002d5y0001-page-2.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/coding-camp-certificate/coding-camp-2025-certificate-fs002d5y0001-page-1.webp",
+    "is_pinned": true
+  },
+  {
+    "title": "Country Award Winner — Intel AI for Youth",
+    "org": "intel",
+    "description": "Country Award Winner in the Intel AI for Youth program (13-17 Years category) for the Agrify project. Recognized for developing an innovative AI-powered agricultural solution addressing real-world food security challenges.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/intel/country-award-winner-agrify-indonesia-13-17-years-habibi-ahmad-aziz/country-award-winner-agrify-indonesia-13-17-years-habibi-ahmad-aziz.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/intel/country-award-winner-agrify-indonesia-13-17-years-habibi-ahmad-aziz/country-award-winner-agrify-indonesia-13-17-years-habibi-ahmad-aziz.webp",
+    "is_pinned": true
+  },
+  {
+    "title": "Fullstack Web Development — Kemnaker",
+    "org": "kemnaker",
+    "description": "Kemnaker (Ministry of Manpower) certification in Fullstack Web Development — covering front-end frameworks, back-end APIs, database management, and full-stack project implementation.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/kemnaker/fullstack-web-development/fullstack-web-development-page-1.webp",
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/kemnaker/fullstack-web-development/fullstack-web-development-page-2.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/kemnaker/fullstack-web-development/fullstack-web-development-page-1.webp",
+    "is_pinned": true
+  },
+  {
+    "title": "Alibaba Cloud Certification",
+    "org": "alibaba-cloud",
+    "description": "Certification from Alibaba Cloud demonstrating foundational knowledge of cloud computing concepts, Alibaba Cloud services, and core cloud infrastructure principles.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/alibaba-cloud/img-31045aba2c15fb1dcf35b18de6a75095.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/alibaba-cloud/img-31045aba2c15fb1dcf35b18de6a75095.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "AWS Cloud Practitioner Essentials",
+    "org": "aws",
+    "description": "Foundational certification covering AWS cloud concepts, core services, security, architecture best practices, pricing, and cloud support fundamentals.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/aws/aws-cloud-practitioner-essentials/aws-cloud-practitioner-essentials.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/aws/aws-cloud-practitioner-essentials/aws-cloud-practitioner-essentials.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "AWS Fargate — Overview",
+    "org": "aws",
+    "description": "Completion of AWS Fargate overview course covering serverless container management, deployment strategies, and AWS ECS integration for scalable microservices.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/aws/aws-fargate-overview/aws-fargate-overview.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/aws/aws-fargate-overview/aws-fargate-overview.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "Baparekraf Developer Day 2024",
+    "org": "dicoding",
+    "description": "Participation in Baparekraf Developer Day 2024 — an offline event organized by the Ministry of Tourism and Creative Economy, focusing on tech innovation and developer ecosystem growth.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/offline-event-baparekraf-developer-day-2024-certificate/offline-event-baparekraf-developer-day-2024-certificate.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/offline-event-baparekraf-developer-day-2024-certificate/offline-event-baparekraf-developer-day-2024-certificate.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "Belajar Back-End Pemula dengan JavaScript",
+    "org": "dicoding",
+    "description": "Beginner back-end development course using JavaScript — covering Node.js, Express.js, RESTful API design, database integration, and server-side application architecture.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/belajar-back-end-pemula-dengan-javascript/belajar-back-end-pemula-dengan-javascript-page-1.webp",
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/belajar-back-end-pemula-dengan-javascript/belajar-back-end-pemula-dengan-javascript-page-2.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/belajar-back-end-pemula-dengan-javascript/belajar-back-end-pemula-dengan-javascript-page-1.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "Belajar Back-End Pemula dengan JavaScript (2)",
+    "org": "dicoding",
+    "description": "Advanced beginner back-end course with JavaScript, reinforcing API development, authentication, database management, and deployment strategies for web applications.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/belajar-back-end-pemula-dengan-javascript-1/belajar-back-end-pemula-dengan-javascript-1-page-1.webp",
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/belajar-back-end-pemula-dengan-javascript-1/belajar-back-end-pemula-dengan-javascript-1-page-2.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/belajar-back-end-pemula-dengan-javascript-1/belajar-back-end-pemula-dengan-javascript-1-page-1.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "Belajar Dasar AI",
+    "org": "dicoding",
+    "description": "Foundational AI course covering machine learning concepts, neural networks, data preprocessing, and practical AI application development techniques.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/belajar-dasar-ai/belajar-dasar-ai-page-1.webp",
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/belajar-dasar-ai/belajar-dasar-ai-page-2.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/belajar-dasar-ai/belajar-dasar-ai-page-1.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "Belajar Dasar Bootstrap",
+    "org": "codepolitan",
+    "description": "Course completion in Bootstrap fundamentals — learning responsive grid systems, components, utilities, and rapid front-end prototyping with the Bootstrap framework.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/codepolitan/certificate-belajar-dasar-bootstrap/certificate-belajar-dasar-bootstrap.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/codepolitan/certificate-belajar-dasar-bootstrap/certificate-belajar-dasar-bootstrap.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "Belajar Dasar CSS",
+    "org": "codepolitan",
+    "description": "Foundational CSS course covering selectors, box model, layouts, flexbox, grid, responsive design, and modern CSS techniques for building styled web pages.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/codepolitan/certificate-belajar-dasar-csspdf/certificate-belajar-dasar-csspdf.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/codepolitan/certificate-belajar-dasar-csspdf/certificate-belajar-dasar-csspdf.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "Belajar Dasar Git dengan GitHub",
+    "org": "dicoding",
+    "description": "Comprehensive Git and GitHub course covering version control workflows, branching strategies, pull requests, collaboration features, and open-source contribution practices.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/belajar-dasar-git-dengan-github/belajar-dasar-git-dengan-github-page-1.webp",
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/belajar-dasar-git-dengan-github/belajar-dasar-git-dengan-github-page-2.webp",
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/belajar-dasar-git-dengan-github/belajar-dasar-git-dengan-github-page-3.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/belajar-dasar-git-dengan-github/belajar-dasar-git-dengan-github-page-1.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "Belajar Dasar HTML",
+    "org": "codepolitan",
+    "description": "Course on HTML fundamentals — learning document structure, semantic elements, forms, tables, multimedia integration, and web accessibility best practices.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/codepolitan/certificate-belajar-dasar-html/certificate-belajar-dasar-html.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/codepolitan/certificate-belajar-dasar-html/certificate-belajar-dasar-html.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "Belajar Dasar JavaScript",
+    "org": "dicoding",
+    "description": "Comprehensive JavaScript fundamentals course covering variables, data types, functions, objects, arrays, closures, asynchronous programming, and ES6+ features.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/belajar-dasar-javascript/belajar-dasar-javascript-page-1.webp",
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/belajar-dasar-javascript/belajar-dasar-javascript-page-2.webp",
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/belajar-dasar-javascript/belajar-dasar-javascript-page-3.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/belajar-dasar-javascript/belajar-dasar-javascript-page-1.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "Belajar Dasar Manajemen Proyek",
+    "org": "dicoding",
+    "description": "Project management fundamentals covering Agile methodologies, Scrum framework, project planning, risk management, and effective team collaboration strategies.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/belajar-dasar-manajemen-proyek/belajar-dasar-manajemen-proyek-page-1.webp",
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/belajar-dasar-manajemen-proyek/belajar-dasar-manajemen-proyek-page-2.webp",
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/belajar-dasar-manajemen-proyek/belajar-dasar-manajemen-proyek-page-3.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/belajar-dasar-manajemen-proyek/belajar-dasar-manajemen-proyek-page-1.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "Belajar Fundamental Front-End Web Development",
+    "org": "dicoding",
+    "description": "Fundamental front-end web development course covering advanced HTML/CSS, responsive design, web components, build tools, and modern front-end architecture patterns.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/belajar-fundamental-front-end-web-development/belajar-fundamental-front-end-web-development-page-1.webp",
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/belajar-fundamental-front-end-web-development/belajar-fundamental-front-end-web-development-page-2.webp",
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/belajar-fundamental-front-end-web-development/belajar-fundamental-front-end-web-development-page-3.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/belajar-fundamental-front-end-web-development/belajar-fundamental-front-end-web-development-page-1.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "Belajar KIRo — Dicoding",
+    "org": "dicoding",
+    "description": "KIRo learning path certification from Dicoding, covering practical software development skills, coding best practices, and real-world project implementation techniques.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/belajar-kiro/belajar-kiro-page-1.webp",
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/belajar-kiro/belajar-kiro-page-2.webp",
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/belajar-kiro/belajar-kiro-page-3.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/belajar-kiro/belajar-kiro-page-1.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "Belajar Visualisasi Data",
+    "org": "dicoding",
+    "description": "Data visualization course covering chart types, data storytelling, visualization tools, and techniques for presenting data-driven insights effectively.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/belajar-visualisasi-data/belajar-visualisasi-data-page-1.webp",
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/belajar-visualisasi-data/belajar-visualisasi-data-page-2.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/belajar-visualisasi-data/belajar-visualisasi-data-page-1.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "Cloud Essential Knowledge Badge",
+    "org": "aws",
+    "description": "AWS Cloud Essential knowledge badge validating understanding of cloud computing concepts, AWS global infrastructure, and core cloud service categories.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/aws/cloud-essential-knowledge-badge/cloud-essential-knowledge-badge.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/aws/cloud-essential-knowledge-badge/cloud-essential-knowledge-badge.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "Cloud Practitioner Essential",
+    "org": "dicoding",
+    "description": "Cloud practitioner essentials course covering cloud computing models, AWS core services, cloud security best practices, and architectural design principles.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/cloud-practitioner-essential/cloud-practitioner-essential-page-1.webp",
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/cloud-practitioner-essential/cloud-practitioner-essential-page-2.webp",
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/cloud-practitioner-essential/cloud-practitioner-essential-page-3.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/cloud-practitioner-essential/cloud-practitioner-essential-page-1.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "Dasar Pemrograman JavaScript",
+    "org": "dicoding",
+    "description": "Core JavaScript programming fundamentals covering syntax, operators, control flow, functions, arrays, objects, and basic DOM manipulation techniques.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/dasar-pemrograman-javascript/dasar-pemrograman-javascript-page-1.webp",
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/dasar-pemrograman-javascript/dasar-pemrograman-javascript-page-2.webp",
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/dasar-pemrograman-javascript/dasar-pemrograman-javascript-page-3.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/dasar-pemrograman-javascript/dasar-pemrograman-javascript-page-1.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "Dasar Pemrograman JavaScript (2)",
+    "org": "dicoding",
+    "description": "Advanced JavaScript fundamentals covering deeper concepts in asynchronous programming, error handling, modules, and modern JavaScript development patterns.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/dasar-pemrograman-javascript-2/dasar-pemrograman-javascript-2-page-1.webp",
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/dasar-pemrograman-javascript-2/dasar-pemrograman-javascript-2-page-2.webp",
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/dasar-pemrograman-javascript-2/dasar-pemrograman-javascript-2-page-3.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/dasar-pemrograman-javascript-2/dasar-pemrograman-javascript-2-page-1.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "Dasar Pemrograman Web",
+    "org": "dicoding",
+    "description": "Web programming fundamentals covering HTML, CSS, JavaScript integration, responsive design principles, and building complete web pages from scratch.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/dasar-pemrograman-web/dasar-pemrograman-web-page-1.webp",
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/dasar-pemrograman-web/dasar-pemrograman-web-page-2.webp",
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/dasar-pemrograman-web/dasar-pemrograman-web-page-3.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/dasar-pemrograman-web/dasar-pemrograman-web-page-1.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "Dasar Pemrograman Web (2)",
+    "org": "dicoding",
+    "description": "Advanced web programming course covering complex layouts, CSS animations, form validation, API integration, and web optimization techniques.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/dasar-pemrograman-web-2/dasar-pemrograman-web-2-page-1.webp",
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/dasar-pemrograman-web-2/dasar-pemrograman-web-2-page-2.webp",
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/dasar-pemrograman-web-2/dasar-pemrograman-web-2-page-3.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/dasar-pemrograman-web-2/dasar-pemrograman-web-2-page-1.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "DevCoach — REST API Caching",
+    "org": "dicoding",
+    "description": "DevCoach session on improving REST API performance with caching strategies — covering cache headers, CDN integration, Redis, and API optimization patterns.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/devcoach-134-back-end-meningkatkan-performa-rest-api-dengan-cache-certificate-7/devcoach-134-back-end-meningkatkan-performa-rest-api-dengan-cache-certificate-7.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/devcoach-134-back-end-meningkatkan-performa-rest-api-dengan-cache-certificate-7/devcoach-134-back-end-meningkatkan-performa-rest-api-dengan-cache-certificate-7.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "DevCoach — Web Component",
+    "org": "dicoding",
+    "description": "DevCoach session on creating custom HTML elements with Web Components — covering Shadow DOM, custom elements, templates, and reusable component architecture.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/devcoach-131-front-end-bikin-elemen-html-sendiri-dengan-web-component-certificate-6/devcoach-131-front-end-bikin-elemen-html-sendiri-dengan-web-component-certificate-6.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/devcoach-131-front-end-bikin-elemen-html-sendiri-dengan-web-component-certificate-6/devcoach-131-front-end-bikin-elemen-html-sendiri-dengan-web-component-certificate-6.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "Developing Sites for the Web — IBM",
+    "org": "ibm",
+    "description": "IBM certification in web development covering responsive design, accessibility standards, cross-browser compatibility, and building professional websites for the modern web.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/ibm/developing-sites-for-the-web/developing-sites-for-the-web.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/ibm/developing-sites-for-the-web/developing-sites-for-the-web.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "Dibimbing.id — Internship Program",
+    "org": "dibimbing",
+    "description": "Completion of Dibimbing.id internship program, demonstrating practical experience in technology projects, teamwork, and professional development in a structured learning environment.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dibimbing/habibi-ahmad-aziz-1/habibi-ahmad-aziz-1-page-1.webp",
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dibimbing/habibi-ahmad-aziz-1/habibi-ahmad-aziz-1-page-2.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dibimbing/habibi-ahmad-aziz-1/habibi-ahmad-aziz-1-page-1.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "Digital Skill Fair — Frontend Development",
+    "org": "dibimbing",
+    "description": "Participation certificate for Digital Skill Fair focusing on frontend development skills, covering modern web technologies and hands-on project experience.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dibimbing/digitalskillfair-frontend/digitalskillfair-frontend.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dibimbing/digitalskillfair-frontend/digitalskillfair-frontend.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "Financial Literacy 101",
+    "org": "dicoding",
+    "description": "Financial literacy course covering personal finance management, budgeting, investing basics, and financial planning for technology professionals.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/financial-literacy-101pdf/financial-literacy-101pdf-page-1.webp",
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/financial-literacy-101pdf/financial-literacy-101pdf-page-2.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/financial-literacy-101pdf/financial-literacy-101pdf-page-1.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "From Generalist to Back-End Specialist",
+    "org": "dicoding",
+    "description": "Career development course guiding the transition from generalist developer to back-end specialist — covering specialized skills, architecture patterns, and career growth strategies.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/from-generalist-to-back-end-specialist-certificate-5/from-generalist-to-back-end-specialist-certificate-5.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/from-generalist-to-back-end-specialist-certificate-5/from-generalist-to-back-end-specialist-certificate-5.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "Fundamental Junior Web Developer",
+    "org": "digitalent",
+    "description": "Digitalent scholarship program certification for Junior Web Developer fundamentals — covering HTML, CSS, JavaScript, responsive design, and basic web development tooling.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/digitalent/fundamental-junior-web-developer/fundamental-junior-web-developer-page-1.webp",
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/digitalent/fundamental-junior-web-developer/fundamental-junior-web-developer-page-2.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/digitalent/fundamental-junior-web-developer/fundamental-junior-web-developer-page-1.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "Git Dasar",
+    "org": "codepolitan",
+    "description": "Introduction to Git version control — covering repository management, branching strategies, commit workflows, remote collaboration, and basic Git commands.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/codepolitan/certificate-git-dasar/certificate-git-dasar.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/codepolitan/certificate-git-dasar/certificate-git-dasar.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "Google Analytics",
+    "org": "google",
+    "description": "Google Analytics certification covering web analytics fundamentals, traffic analysis, conversion tracking, reporting, and data-driven decision-making for digital platforms.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/google/google-analityc/google-analityc.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/google/google-analityc/google-analityc.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "IBM SkillsBuild — Completion Certificate",
+    "org": "ibm",
+    "description": "IBM SkillsBuild program certification demonstrating proficiency in technology skills through IBM's digital learning platform, covering modern tech and professional development.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/ibm/completion-certificate-skillsbuild/completion-certificate-skillsbuild.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/ibm/completion-certificate-skillsbuild/completion-certificate-skillsbuild.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "Intermediate Junior Web Developer",
+    "org": "digitalent",
+    "description": "Advanced Digitalent certification for Junior Web Developers covering intermediate topics in front-end and back-end development, databases, and web application deployment.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/digitalent/sertifikat-habibi-ahmad-aziz-intermediate-junior-web-developer/sertifikat-habibi-ahmad-aziz-intermediate-junior-web-developer-page-1.webp",
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/digitalent/sertifikat-habibi-ahmad-aziz-intermediate-junior-web-developer/sertifikat-habibi-ahmad-aziz-intermediate-junior-web-developer-page-2.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/digitalent/sertifikat-habibi-ahmad-aziz-intermediate-junior-web-developer/sertifikat-habibi-ahmad-aziz-intermediate-junior-web-developer-page-1.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "Internet Introduction — MySkills",
+    "org": "my-skills",
+    "description": "MySkills certification on Internet fundamentals covering network basics, web technologies, internet protocols, and how the World Wide Web operates at a foundational level.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/my-skills/internet-introduction/internet-introduction.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/my-skills/internet-introduction/internet-introduction.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "Introduction to Containers",
+    "org": "aws",
+    "description": "Certification covering container fundamentals, Docker concepts, container orchestration, and deploying containerized applications on AWS infrastructure.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/aws/introduction-to-containers/introduction-to-containers.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/aws/introduction-to-containers/introduction-to-containers.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "JavaScript Dasar",
+    "org": "codepolitan",
+    "description": "Foundational JavaScript course covering variables, functions, control flow, DOM manipulation, events, and core programming concepts for web interactivity.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/codepolitan/certificate-javascript-dasar/certificate-javascript-dasar.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/codepolitan/certificate-javascript-dasar/certificate-javascript-dasar.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "Konsep Pemrograman",
+    "org": "digitalent",
+    "description": "Digitalent course on programming concepts covering data structures, algorithms, object-oriented programming, and software development methodologies.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/digitalent/konsep-pemrograman/konsep-pemrograman-page-1.webp",
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/digitalent/konsep-pemrograman/konsep-pemrograman-page-2.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/digitalent/konsep-pemrograman/konsep-pemrograman-page-1.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "Maju Bareng AI — Hacktiv8",
+    "org": "hacktiv8",
+    "description": "Participation in Hacktiv8's 'Maju Bareng AI' program — exploring artificial intelligence applications, hands-on AI projects, and learning from industry practitioners.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/hacktiv8/maju-bareng-ai-habibi-ahmad-aziz/maju-bareng-ai-habibi-ahmad-aziz.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/hacktiv8/maju-bareng-ai-habibi-ahmad-aziz/maju-bareng-ai-habibi-ahmad-aziz.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "Membuat Front-End Web Pemula",
+    "org": "dicoding",
+    "description": "Beginner front-end web development course focusing on building interactive web interfaces, styling with CSS, and adding functionality with JavaScript.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/membuat-front-end-web-pemula/membuat-front-end-web-pemula-page-1.webp",
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/membuat-front-end-web-pemula/membuat-front-end-web-pemula-page-2.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/membuat-front-end-web-pemula/membuat-front-end-web-pemula-page-1.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "Membuat Front-End Web Pemula (2)",
+    "org": "dicoding",
+    "description": "Advanced beginner front-end course covering more complex UI patterns, state management, API consumption, and modern front-end development workflows.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/membuat-front-end-web-pemula-2/membuat-front-end-web-pemula-2-page-1.webp",
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/membuat-front-end-web-pemula-2/membuat-front-end-web-pemula-2-page-2.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/membuat-front-end-web-pemula-2/membuat-front-end-web-pemula-2-page-1.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "Memulai Dasar Pemrograman untuk Jadi Pengembang Software",
+    "org": "dicoding",
+    "description": "Comprehensive introductory course covering software development fundamentals, algorithmic thinking, programming paradigms, and the path to becoming a professional software developer.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/memulai-dasar-pemrograman-untuk-jadi-pengembang-software/memulai-dasar-pemrograman-untuk-jadi-pengembang-software-page-1.webp",
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/memulai-dasar-pemrograman-untuk-jadi-pengembang-software/memulai-dasar-pemrograman-untuk-jadi-pengembang-software-page-2.webp",
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/memulai-dasar-pemrograman-untuk-jadi-pengembang-software/memulai-dasar-pemrograman-untuk-jadi-pengembang-software-page-3.webp",
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/memulai-dasar-pemrograman-untuk-jadi-pengembang-software/memulai-dasar-pemrograman-untuk-jadi-pengembang-software-page-4.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/memulai-dasar-pemrograman-untuk-jadi-pengembang-software/memulai-dasar-pemrograman-untuk-jadi-pengembang-software-page-1.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "Memulai Pemrograman dengan Dart",
+    "org": "dicoding",
+    "description": "Introduction to Dart programming language covering syntax, data types, object-oriented programming, asynchronous programming, and building simple Dart applications.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/memulai-pemrograman-dengan-dart/memulai-pemrograman-dengan-dart-page-1.webp",
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/memulai-pemrograman-dengan-dart/memulai-pemrograman-dengan-dart-page-2.webp",
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/memulai-pemrograman-dengan-dart/memulai-pemrograman-dengan-dart-page-3.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/memulai-pemrograman-dengan-dart/memulai-pemrograman-dengan-dart-page-1.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "Mengenal Dasar Pemrograman Komputer",
+    "org": "codepolitan",
+    "description": "Introductory course to computer programming covering algorithmic thinking, data types, control structures, and problem-solving fundamentals for beginners.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/codepolitan/certificate-mengenal-dasar-pemrograman-komputer/certificate-mengenal-dasar-pemrograman-komputer.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/codepolitan/certificate-mengenal-dasar-pemrograman-komputer/certificate-mengenal-dasar-pemrograman-komputer.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "Pengenalan ke Logika Pemrograman (Programming Logic 101)",
+    "org": "dicoding",
+    "description": "Introduction to programming logic covering computational thinking, algorithmic problem-solving, flowcharts, pseudocode, and foundational logical reasoning for coding.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/pengenalan-ke-logika-pemrograman-programming-logic-101/pengenalan-ke-logika-pemrograman-programming-logic-101-page-1.webp",
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/pengenalan-ke-logika-pemrograman-programming-logic-101/pengenalan-ke-logika-pemrograman-programming-logic-101-page-2.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dicoding/pengenalan-ke-logika-pemrograman-programming-logic-101/pengenalan-ke-logika-pemrograman-programming-logic-101-page-1.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "Pertamina — Technology Program",
+    "org": "pertamina",
+    "description": "Participation in Pertamina's technology program, demonstrating engagement with industry-level projects and exposure to real-world energy sector technology challenges.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/pertamina/habibi-ahmad-aziz/habibi-ahmad-aziz.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/pertamina/habibi-ahmad-aziz/habibi-ahmad-aziz.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "SIC 7 — Student Internship Certification",
+    "org": "dibimbing",
+    "description": "Student Internship Certification (SIC 7) from Dibimbing.id, completing a structured internship program focused on practical industry skills and project-based learning in technology.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dibimbing/bulk-1-template-sertifikat-sic-7-pages-26/bulk-1-template-sertifikat-sic-7-pages-26-page-1.webp",
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dibimbing/bulk-1-template-sertifikat-sic-7-pages-26/bulk-1-template-sertifikat-sic-7-pages-26-page-2.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/dibimbing/bulk-1-template-sertifikat-sic-7-pages-26/bulk-1-template-sertifikat-sic-7-pages-26-page-1.webp",
+    "is_pinned": false
+  },
+  {
+    "title": "Web3 HackQuest — Participation",
+    "org": "web3-hackquest",
+    "description": "Participation in Web3 HackQuest hackathon, exploring blockchain technology, decentralized applications, smart contracts, and Web3 development fundamentals.",
+    "pages": [
+      "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/web3-hackquest/habibi-ahmad-aziz-5701981.webp"
+    ],
+    "thumb": "https://tjxcfcllkceoauuwurfe.supabase.co/storage/v1/object/public/certificates/web3-hackquest/habibi-ahmad-aziz-5701981.webp",
+    "is_pinned": false
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "wrapyourgit",
+    "name": "wrapyourgit",
+    "kind": "Web app",
+    "description": "Your GitHub year played back as a short animated story with its own soundtrack: contributions, streaks, languages, projects, and the kind of developer you turned out to be.",
+    "facts": [
+      "9 chapters",
+      "Read-only GitHub sign-in",
+      "Delete your data anytime"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "install": "",
+    "repo_url": "https://github.com/habibiahmada/wrapyourgit",
+    "site_url": "https://wrapyourgit.habibiahmada.dev",
+    "site_label": "Live",
+    "fork_of": ""
+  },
+  {
+    "slug": "autumnnote-plus",
+    "name": "autumnnote-plus",
+    "kind": "npm package",
+    "description": "A WYSIWYG rich-text editor in plain JavaScript. No jQuery, no runtime dependencies, no execCommand, so Chrome, Firefox, and Safari produce the same markup.",
+    "facts": [
+      "0 runtime deps",
+      "React + Vue wrappers",
+      "9 UI languages"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "install": "npm install autumnnote-plus",
+    "repo_url": "https://github.com/habibiahmada/autumnnote-plus",
+    "site_url": "https://autumnnote.habibiahmada.dev",
+    "site_label": "Docs",
+    "fork_of": "Autumn Note 3.1.0 (https://github.com/cmm-cmm/Autumn-Note)"
+  },
+  {
+    "slug": "portofolio-terminal",
+    "name": "habibiahmada",
+    "kind": "CLI portfolio",
+    "description": "This portfolio as a terminal app. A Go TUI built with Bubble Tea, shipped as one binary per platform and started with npx.",
+    "facts": [
+      "Go + Bubble Tea",
+      "5 platform builds",
+      "Live portfolio sync"
+    ],
+    "language": "Go",
+    "license": "MIT",
+    "install": "npx habibiahmada",
+    "repo_url": "https://github.com/habibiahmada/portofolio-terminal",
+    "site_url": "https://www.npmjs.com/package/habibiahmada",
+    "site_label": "npm",
+    "fork_of": ""
+  },
+  {
+    "slug": "emoji-picker",
+    "name": "emoji-picker",
+    "kind": "Linux desktop app",
+    "description": "An emoji popup for low-RAM Linux X11 desktops. Press Win+. and the emoji lands in the window you were typing in. No Electron, no Flatpak.",
+    "facts": [
+      "~225 KB binary",
+      "~30 MB idle",
+      "1,914 emoji"
+    ],
+    "language": "C + GTK3",
+    "license": "MIT",
+    "install": "",
+    "repo_url": "https://github.com/habibiahmada/emoji-picker",
+    "site_url": "",
+    "site_label": "",
+    "fork_of": ""
+  }
+]

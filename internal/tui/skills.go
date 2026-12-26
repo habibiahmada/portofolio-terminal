@@ -54,7 +54,11 @@ func (m *App) renderSkillsContent() string {
 		lines = append(lines, header, chipBlock, descBlock, "")
 	}
 
-	overview := styles.MutedStyle.Render("● 16+ core technologies across the stack - from responsive UI through APIs, databases, and cloud deployment.")
+	total := 0
+	for _, cat := range categories {
+		total += len(cat.Skills)
+	}
+	overview := styles.MutedStyle.Render(fmt.Sprintf("● %d technologies, from responsive UI through APIs, databases, and cloud deployment.", total))
 	lines = append(lines, overview)
 
 	return strings.Join(lines, "\n")

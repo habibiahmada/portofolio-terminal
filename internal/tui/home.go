@@ -52,13 +52,16 @@ func (m *App) renderHomeHero(width int) string {
 	return strings.Join(lines, "\n")
 }
 
-// featuredProjects returns the featured project slice (up to 4).
+// maxFeatured matches the number of projects on the website home page.
+const maxFeatured = 6
+
+// featuredProjects returns the featured project slice (up to maxFeatured).
 func (m *App) featuredProjects() []data.Project {
-	out := make([]data.Project, 0, 4)
+	out := make([]data.Project, 0, maxFeatured)
 	for _, p := range m.projects {
 		if p.Featured {
 			out = append(out, p)
-			if len(out) == 4 {
+			if len(out) == maxFeatured {
 				break
 			}
 		}
@@ -140,7 +143,9 @@ func buildCardLines(p data.Project, inner int, selected bool) []string {
 	if selected {
 		prefix = styles.PrimaryText.Render("▸ ")
 	}
-	rawTitle := prefix + styles.HomeCardTitleStyle.Render(p.Name)
+	// "MIRU: waste-bank system" is "MIRU" on a card, as on the website home page.
+	name, _, _ := strings.Cut(p.Name, ":")
+	rawTitle := prefix + styles.HomeCardTitleStyle.Render(name)
 	titleLines := strings.Split(components.ReflowBlock(rawTitle, inner), "\n")
 
 	tagsStr := p.Year + " · " + strings.Join(p.Tags, " · ")
@@ -161,11 +166,11 @@ func applyCardBorder(body string, inner int, selected bool) string {
 		Border(lipgloss.RoundedBorder()).
 		BorderForeground(borderColor).
 		Padding(0, 1).
-		Width(inner). // outer = inner + padding(2) + border(2) = cardOuter
+		Width(inner + 2). // Lip Gloss counts the padding in Width; the border adds 2 more
 		Render(body)
 }
 
-// renderHomeTrusted — centered "Trusted & Supported By" heading followed by company strip.
+// renderHomeTrusted — centered heading followed by the schools and teams strip.
 func (m *App) renderHomeTrusted(width int) string {
 	names := make([]string, 0, len(m.companies))
 	for _, c := range m.companies {
@@ -174,7 +179,7 @@ func (m *App) renderHomeTrusted(width int) string {
 	line := strings.Join(names, " · ")
 
 	heading := components.CenterText(
-		styles.SectionTitleStyle.Render("Trusted & Supported By"), width,
+		styles.SectionTitleStyle.Render("Where I have learned and worked"), width,
 	)
 
 	var centered []string

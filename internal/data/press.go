@@ -4,14 +4,16 @@ package data
 func GetPress() []Press {
 	return []Press{
 		{
-			Title:    "From zero tech background to shipping under real deadlines.",
-			Body:     "Coding Camp did not hand me confidence. It forced me to build, present, and intern at the same time. That pressure is still how I work: clear scope, thin vertical slice, ship.",
-			CTALabel: "Read the Dicoding story",
+			Title:    "Dicoding told my story",
+			Body:     "From zero tech background to shipping under real deadlines.",
+			CTALabel: "Read the story",
+			URL:      "https://www.dicoding.com/blog/lulus-coding-camp-bentuk-keyakinan-habibi-untuk-melangkah-di-dunia-teknologi/",
 		},
 		{
-			Title:    "Indonesia country award for Agrify at a global AI festival.",
-			Body:     "Our team built Agrify for AI Changemakers. I owned the product surface: turn model output into advice a farmer can act on, not another pretty dashboard.",
-			CTALabel: "See the Intel winners list",
+			Title:    "Intel picked Agrify for Indonesia",
+			Body:     "Country award, AI Global Impact Festival 2025. Built by a team of three.",
+			CTALabel: "See the winners list",
+			URL:      "https://www.intel.com/content/www/us/en/corporate/artificial-intelligence/winner2025.html",
 		},
 	}
 }
