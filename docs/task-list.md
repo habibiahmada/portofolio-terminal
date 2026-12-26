@@ -1,5 +1,7 @@
 # Task List & Roadmap
 
+> **Riwayat.** Daftar ini mencatat pengerjaan awal dan tidak diperbarui lagi. Bagian SSH dan EC2 dihentikan 21 November 2026. Data dari API website (5.1 dan 5.5) sudah berjalan, lihat [data-strategy.md](data-strategy.md).
+
 Daftar task proyek **habibiahmada-terminal** dengan status terkini.
 
 **Legenda:** ✅ Selesai · 🔄 Sebagian · ⬜ Belum · 🔮 Fase berikutnya
@@ -294,7 +296,7 @@ Visual polish sebelum portfolio parity & deploy production. Lihat [tui-illustrat
 | 4.4 | systemd service (`portfolio-ssh.service`) | ✅ | `deploy/portfolio-ssh.service` |
 | 4.5 | Layout server `/opt/habibiahmada/` | ✅ | `scripts/deploy-ssh.sh` (build + host key + pipa install) |
 | 4.6 | SSH host key management (production) | ✅ | Auto-generate di deploy script |
-| 4.7 | DNS `ssh.habibiahmada.dev` → EC2 (grey cloud) | ⬜ | Cloudflare A record → `52.55.210.120` |
+| 4.7 | DNS `ssh.habibiahmada.dev` → EC2 (grey cloud) | ⬜ | Cloudflare A record → IP EC2 |
 | 4.8 | Monitoring & health check | 🔮 | |
 
 ### Distribusi & CTA
@@ -312,11 +314,11 @@ Visual polish sebelum portfolio parity & deploy production. Lihat [tui-illustrat
 
 | # | Task | Status | Catatan |
 |---|------|--------|---------|
-| 5.1 | Portfolio API (fetch data dari Supabase) | 🔮 | Opsi B di data-strategy.md |
+| 5.1 | Portfolio API (fetch data dari Supabase) | ✅ | Lihat data-strategy.md |
 | 5.2 | Theme switcher (dark/light) | 🔮 | |
 | 5.3 | Migrasi EC2 → VPS | 🔮 | |
 | 5.4 | Windows SSH native support | 🔮 | |
-| 5.5 | Data dinamis via API/Supabase | 🔮 | Opsi B di data-strategy.md |
+| 5.5 | Data dinamis via API/Supabase | ✅ | Lihat data-strategy.md |
 
 ---
 

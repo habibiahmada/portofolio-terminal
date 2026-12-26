@@ -1,170 +1,50 @@
 # Arsitektur
 
-Dokumen ini merangkum arsitektur platform portfolio Habibi Ahmad Aziz.
+Satu portfolio, dua tampilan: website dan terminal. Keduanya membaca data yang sama.
 
-## Visi
-
-Satu ekosistem portfolio dengan tiga interface:
-
-```
-                         HABIBI AHMAD AZIZ
-                         Developer Platform
-                                │
-             ┌──────────────────┼──────────────────┐
-             │                  │                  │
-             ▼                  ▼                  ▼
-          WEBSITE              CLI                SSH
-             │                  │                  │
-     habibiahmada.dev    npx habibiahmada    ssh ssh.habibiahmada.dev
-             │                  │                  │
-             ▼                  │                  ▼
-          Cloudflare            │                AWS EC2
-             │                  │                  │
-             ▼                  │                  │
-           Vercel               │                Go TUI
-             │                  │                  │
-          Next.js               │                  │
-             │                  ▼                  │
-             │             Go Binary               │
-             │                  │                  │
-             └──────────────────┼──────────────────┘
-                                │
-                                ▼
-                           Supabase (website)
-                                │
-                                ▼
-                         PostgreSQL
+```mermaid
+flowchart LR
+  DB[(Supabase)] --> Web[Next.js di Vercel]
+  Web --> Browser
+  Web -->|/api/public| TUI[Aplikasi Go]
+  npm[npm] -->|unduh binary| TUI
+  TUI --> Terminal
 ```
 
-**Prinsip:** Website, CLI, dan SSH bukan tiga portfolio berbeda. Mereka adalah tiga presentation layer dengan identitas yang sama.
+## Bagian aplikasi
 
-## Layer Pengguna
+| Lapisan | Folder | Tugas |
+|---------|--------|-------|
+| Entry point | `cmd/portfolio` | Menyalakan Bubble Tea, tanpa logika tampilan |
+| Halaman | `internal/tui` | Navigasi, input, isi tiap halaman |
+| Komponen | `internal/components` | Kartu, header, menu, robot, dan bagian lain |
+| Data | `internal/data` | Data, pengambil API, salinan offline |
+| Pembersih | `internal/sanitize` | Membuang karakter kontrol dari teks API |
+| Gaya | `internal/styles` | Warna dan gaya Lip Gloss |
 
-| Tipe user | Akses | Pengalaman |
-|-----------|-------|------------|
-| Pengguna biasa | `https://habibiahmada.dev` | Website portfolio modern |
-| Developer | `npx habibiahmada` | TUI lokal |
-| Developer/Linux enthusiast | `ssh ssh.habibiahmada.dev` | TUI melalui SSH |
+Aturannya: halaman membaca dari `internal/data`, bukan menulis isi portfolio sendiri, dan warna hanya berasal dari `internal/styles`.
 
-## Website Stack
+## Saat dijalankan
 
-```
-Browser → Cloudflare (DNS, TLS, proxy) → Vercel → Next.js → Supabase → PostgreSQL
-```
+1. `npx` mengunduh package, lalu `npm/index.js` memilih binary yang cocok dengan OS dan arsitektur.
+2. Aplikasi menampilkan splash dan memakai salinan offline lebih dulu.
+3. Di latar belakang, aplikasi mengambil data terbaru dari website dan mengganti isinya. Lihat [data-strategy.md](data-strategy.md).
 
-Cloudflare berfungsi sebagai edge/network layer, bukan tempat utama aplikasi.
+## Kalau ada yang mati
 
-Website menangani: Home, About, Projects, Experience, Skills, Certificates, Blog, Contact.
+| Yang mati | Website | Terminal |
+|-----------|---------|----------|
+| Supabase | Memakai cache selama masih ada | Data API atau salinan offline |
+| Vercel | Mati | Jalan dengan salinan offline |
+| Internet pengguna | Mati | Jalan dengan salinan offline bila package sudah terunduh |
 
-Repository target: `portfolio-web/` (terpisah dari terminal).
+## Repo terkait
 
-## Terminal Stack
+| Repo | Isi | Rilis |
+|------|-----|-------|
+| [portofolio](https://github.com/habibiahmada/portofolio) | Website dan API | Vercel dari `main` |
+| [portofolio-terminal](https://github.com/habibiahmada/portofolio-terminal) | Aplikasi ini | npm dari tag `v*` |
 
-```
-                    ┌───────────────┐
-                    │ Portfolio Data│ (bundled di Go, v1)
-                    └───────┬───────┘
-                            │
-                            ▼
-                    ┌───────────────┐
-                    │   TUI Core    │
-                    │  Bubble Tea   │
-                    └───────┬───────┘
-                            │
-             ┌──────────────┴──────────────┐
-             │                             │
-             ▼                             ▼
-       Local Runtime                SSH Runtime
-       (cmd/portfolio)             (cmd/ssh + Wish)
-             │                             │
-             ▼                             ▼
-          npx                           EC2
-```
+## SSH
 
-## Data Flow — Koreksi Arsitektur
-
-CLI tidak perlu melalui Supabase di v1:
-
-```
-Website ───────► Supabase
-                    ▲
-                    │
-Telegram Agent ─────┘
-
-CLI ───────────► Local portfolio data (bundled)
-SSH ───────────► Local/server portfolio data (bundled)
-```
-
-Opsi sinkronisasi penuh via Portfolio API ke Supabase ada, tetapi untuk v1 dipilih **data statis dibundel ke binary/package**.
-
-## EC2 Workload
-
-```
-AWS EC2
-├── Telegram Agent
-│   ├── Finance
-│   ├── News
-│   └── Blog Automation
-└── SSH Portfolio
-    └── Go TUI (Wish)
-```
-
-Scheduler EC2 menyalakan instance 3× sehari untuk Telegram Agent. SSH portfolio ikut tersedia saat EC2 ON.
-
-Migrasi ke VPS tidak mengubah konsep aplikasi Go TUI.
-
-## Blog Automation Flow
-
-```
-Telegram Agent → Generate Article → Supabase/CMS → Next.js → habibiahmada.dev/blog
-```
-
-## GitHub & CI/CD
-
-```
-                         GitHub
-                           │
-          ┌────────────────┼────────────────┐
-          │                │                │
-          ▼                ▼                ▼
-    portfolio-web    terminal-portfolio   agent
-          │                │                │
-          ▼                ▼                ▼
-        Vercel            npm             AWS EC2
-```
-
-| Repo | Pipeline |
-|------|----------|
-| portfolio-web | Git push → GitHub → Vercel → Production |
-| terminal-portfolio | Git push → GitHub Actions → Go build → Release → npm publish |
-| agent | Git push → GitHub Actions → Deploy → EC2 |
-
-## Dependency Isolation
-
-```
-                    ┌──────────────┐
-                    │   Supabase   │
-                    └──────▲───────┘
-                           │ optional data
-             ┌─────────────┴─────────────┐
-             │                           │
-        ┌────▼─────┐                ┌────▼─────┐
-        │ Next.js  │                │ Go TUI   │
-        └────▲─────┘                └────▲─────┘
-             │                           │
-          Vercel                   npx / SSH
-             │                           │
-             ▼                           ▼
-         Browser                       User
-```
-
-## Satu TUI, Dua Transport
-
-```
-              TUI CORE
-             /        \
-            /          \
-         npx            SSH
-```
-
-Jangan membuat `npx portfolio → TUI A` dan `ssh portfolio → TUI B`.
+`cmd/ssh` menjalankan aplikasi yang sama lewat SSH. Server-nya dihentikan 21 November 2026 dan kodenya tidak di-deploy. Riwayatnya ada di [npx-vs-ssh.md](npx-vs-ssh.md).
